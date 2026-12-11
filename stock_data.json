@@ -2,10 +2,10 @@
     {
         "symbol": "AAPL",
         "name": "Apple Inc.",
-        "price": 352.27,
-        "change": 3.37,
-        "change_percent": 0.97,
-        "market_cap": 5119251593484.68,
+        "price": 341.43,
+        "change": 0.03,
+        "change_percent": 0.01,
+        "market_cap": 4961722793823.12,
         "description": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories worldwide. The company is best known for its iPhone, Mac, and iPad product lines, alongside a growing high-margin services business including Apple Pay, iCloud, and the App Store. It remains the largest technology company by revenue and market capitalization, distinguished by its integrated hardware-software ecosystem.",
         "ceo": "Mr. Timothy D. Cook",
         "hq": "Cupertino, CA, United States",
@@ -19,59 +19,54 @@
         "high_52": 360.83,
         "low_52": 243.42,
         "beta": 1.07,
-        "sharpe_ratio": 0.5,
-        "sortino_ratio": 0.72,
+        "sharpe_ratio": 0.49,
+        "sortino_ratio": 0.71,
         "max_drawdown_pct": -33.36,
         "full_history": [
             {
-                "date": "2021-12-10",
-                "price": 175.15,
-                "drawdown": 0.0
-            },
-            {
                 "date": "2021-12-13",
                 "price": 171.53,
-                "drawdown": -2.07
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
                 "price": 170.16,
-                "drawdown": -2.85
+                "drawdown": -0.8
             },
             {
                 "date": "2021-12-15",
                 "price": 175.01,
-                "drawdown": -0.08
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-16",
                 "price": 168.13,
-                "drawdown": -4.01
+                "drawdown": -3.93
             },
             {
                 "date": "2021-12-17",
                 "price": 167.04,
-                "drawdown": -4.63
+                "drawdown": -4.55
             },
             {
                 "date": "2021-12-20",
-                "price": 165.68,
-                "drawdown": -5.41
+                "price": 165.69,
+                "drawdown": -5.33
             },
             {
                 "date": "2021-12-21",
                 "price": 168.85,
-                "drawdown": -3.6
+                "drawdown": -3.52
             },
             {
                 "date": "2021-12-22",
                 "price": 171.43,
-                "drawdown": -2.12
+                "drawdown": -2.05
             },
             {
                 "date": "2021-12-23",
                 "price": 172.06,
-                "drawdown": -1.76
+                "drawdown": -1.69
             },
             {
                 "date": "2021-12-27",
@@ -2805,7 +2800,7 @@
             },
             {
                 "date": "2024-02-29",
-                "price": 178.66,
+                "price": 178.67,
                 "drawdown": -8.65
             },
             {
@@ -4270,8 +4265,8 @@
             },
             {
                 "date": "2025-05-01",
-                "price": 211.86,
-                "drawdown": -17.55
+                "price": 211.85,
+                "drawdown": -17.56
             },
             {
                 "date": "2025-05-02",
@@ -6292,6 +6287,11 @@
                 "date": "2026-12-09",
                 "price": 352.27,
                 "drawdown": -1.75
+            },
+            {
+                "date": "2026-12-10",
+                "price": 341.43,
+                "drawdown": -4.77
             }
         ],
         "financials": {
@@ -6307,10 +6307,10 @@
     {
         "symbol": "MSFT",
         "name": "Microsoft Corporation",
-        "price": 457.89,
-        "change": 2.2,
-        "change_percent": 0.48,
-        "market_cap": 3400380332197.427,
+        "price": 441.6,
+        "change": 1.58,
+        "change_percent": 0.36,
+        "market_cap": 3279407559489.0947,
         "description": "Microsoft Corporation develops and supports software, services, devices, and solutions worldwide. Its dominance is anchored by the Microsoft 365 suite and the Windows operating system, while its Intelligent Cloud segment, driven by Azure, positions it as a leader in enterprise cloud computing. The company is also a major player in gaming (Xbox) and artificial intelligence through its partnership with OpenAI.",
         "ceo": "Mr. Satya  Nadella",
         "hq": "Redmond, WA, United States",
@@ -6324,1904 +6324,1899 @@
         "high_52": 559.15,
         "low_52": 349.2,
         "beta": 1.06,
-        "sharpe_ratio": 0.24,
-        "sortino_ratio": 0.36,
-        "max_drawdown_pct": -37.04,
+        "sharpe_ratio": 0.22,
+        "sortino_ratio": 0.33,
+        "max_drawdown_pct": -37.03,
         "full_history": [
-            {
-                "date": "2021-12-10",
-                "price": 328.71,
-                "drawdown": 0.0
-            },
             {
                 "date": "2021-12-13",
                 "price": 325.7,
-                "drawdown": -0.92
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
                 "price": 315.08,
-                "drawdown": -4.15
+                "drawdown": -3.26
             },
             {
                 "date": "2021-12-15",
                 "price": 321.14,
-                "drawdown": -2.3
+                "drawdown": -1.4
             },
             {
                 "date": "2021-12-16",
                 "price": 311.78,
-                "drawdown": -5.15
+                "drawdown": -4.27
             },
             {
                 "date": "2021-12-17",
                 "price": 310.73,
-                "drawdown": -5.47
+                "drawdown": -4.6
             },
             {
                 "date": "2021-12-20",
-                "price": 306.99,
-                "drawdown": -6.61
+                "price": 307.0,
+                "drawdown": -5.74
             },
             {
                 "date": "2021-12-21",
                 "price": 314.08,
-                "drawdown": -4.45
+                "drawdown": -3.57
             },
             {
                 "date": "2021-12-22",
                 "price": 319.75,
-                "drawdown": -2.73
+                "drawdown": -1.83
             },
             {
                 "date": "2021-12-23",
                 "price": 321.18,
-                "drawdown": -2.29
+                "drawdown": -1.39
             },
             {
                 "date": "2021-12-27",
                 "price": 328.63,
-                "drawdown": -0.02
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-28",
                 "price": 327.47,
-                "drawdown": -0.38
+                "drawdown": -0.35
             },
             {
                 "date": "2021-12-29",
                 "price": 328.15,
-                "drawdown": -0.17
+                "drawdown": -0.15
             },
             {
                 "date": "2021-12-30",
                 "price": 325.62,
-                "drawdown": -0.94
+                "drawdown": -0.92
             },
             {
                 "date": "2021-12-31",
                 "price": 322.74,
-                "drawdown": -1.82
+                "drawdown": -1.79
             },
             {
                 "date": "2022-01-03",
                 "price": 321.24,
-                "drawdown": -2.27
+                "drawdown": -2.25
             },
             {
                 "date": "2022-01-04",
                 "price": 315.73,
-                "drawdown": -3.95
+                "drawdown": -3.93
             },
             {
                 "date": "2022-01-05",
                 "price": 303.61,
-                "drawdown": -7.64
+                "drawdown": -7.61
             },
             {
                 "date": "2022-01-06",
                 "price": 301.21,
-                "drawdown": -8.37
+                "drawdown": -8.34
             },
             {
                 "date": "2022-01-07",
                 "price": 301.36,
-                "drawdown": -8.32
+                "drawdown": -8.3
             },
             {
                 "date": "2022-01-10",
                 "price": 301.58,
-                "drawdown": -8.25
+                "drawdown": -8.23
             },
             {
                 "date": "2022-01-11",
                 "price": 302.26,
-                "drawdown": -8.05
+                "drawdown": -8.02
             },
             {
                 "date": "2022-01-12",
                 "price": 305.42,
-                "drawdown": -7.09
+                "drawdown": -7.06
             },
             {
                 "date": "2022-01-13",
                 "price": 292.49,
-                "drawdown": -11.02
+                "drawdown": -11.0
             },
             {
                 "date": "2022-01-14",
                 "price": 297.68,
-                "drawdown": -9.44
+                "drawdown": -9.42
             },
             {
                 "date": "2022-01-18",
                 "price": 290.43,
-                "drawdown": -11.65
+                "drawdown": -11.62
             },
             {
                 "date": "2022-01-19",
                 "price": 291.08,
-                "drawdown": -11.45
+                "drawdown": -11.43
             },
             {
                 "date": "2022-01-20",
                 "price": 289.42,
-                "drawdown": -11.95
+                "drawdown": -11.93
             },
             {
                 "date": "2022-01-21",
                 "price": 284.08,
-                "drawdown": -13.58
+                "drawdown": -13.56
             },
             {
                 "date": "2022-01-24",
                 "price": 284.41,
-                "drawdown": -13.48
+                "drawdown": -13.46
             },
             {
                 "date": "2022-01-25",
                 "price": 276.84,
-                "drawdown": -15.78
+                "drawdown": -15.76
             },
             {
                 "date": "2022-01-26",
                 "price": 284.73,
-                "drawdown": -13.38
+                "drawdown": -13.36
             },
             {
                 "date": "2022-01-27",
                 "price": 287.74,
-                "drawdown": -12.46
+                "drawdown": -12.44
             },
             {
                 "date": "2022-01-28",
                 "price": 295.82,
-                "drawdown": -10.01
+                "drawdown": -9.98
             },
             {
                 "date": "2022-01-31",
                 "price": 298.43,
-                "drawdown": -9.21
+                "drawdown": -9.19
             },
             {
                 "date": "2022-02-01",
                 "price": 296.3,
-                "drawdown": -9.86
+                "drawdown": -9.84
             },
             {
                 "date": "2022-02-02",
                 "price": 300.81,
-                "drawdown": -8.49
+                "drawdown": -8.47
             },
             {
                 "date": "2022-02-03",
                 "price": 289.09,
-                "drawdown": -12.05
+                "drawdown": -12.03
             },
             {
                 "date": "2022-02-04",
                 "price": 293.59,
-                "drawdown": -10.68
+                "drawdown": -10.66
             },
             {
                 "date": "2022-02-07",
                 "price": 288.8,
-                "drawdown": -12.14
+                "drawdown": -12.12
             },
             {
                 "date": "2022-02-08",
                 "price": 292.26,
-                "drawdown": -11.09
+                "drawdown": -11.07
             },
             {
                 "date": "2022-02-09",
                 "price": 298.65,
-                "drawdown": -9.14
+                "drawdown": -9.12
             },
             {
                 "date": "2022-02-10",
                 "price": 290.17,
-                "drawdown": -11.72
+                "drawdown": -11.7
             },
             {
                 "date": "2022-02-11",
                 "price": 283.13,
-                "drawdown": -13.87
+                "drawdown": -13.85
             },
             {
                 "date": "2022-02-14",
                 "price": 283.09,
-                "drawdown": -13.88
+                "drawdown": -13.86
             },
             {
                 "date": "2022-02-15",
                 "price": 288.34,
-                "drawdown": -12.28
+                "drawdown": -12.26
             },
             {
                 "date": "2022-02-16",
                 "price": 288.0,
-                "drawdown": -12.38
+                "drawdown": -12.36
             },
             {
                 "date": "2022-02-17",
                 "price": 279.57,
-                "drawdown": -14.95
+                "drawdown": -14.93
             },
             {
                 "date": "2022-02-18",
                 "price": 276.88,
-                "drawdown": -15.77
+                "drawdown": -15.75
             },
             {
                 "date": "2022-02-22",
                 "price": 276.68,
-                "drawdown": -15.83
+                "drawdown": -15.81
             },
             {
                 "date": "2022-02-23",
                 "price": 269.51,
-                "drawdown": -18.01
+                "drawdown": -17.99
             },
             {
                 "date": "2022-02-24",
                 "price": 283.28,
-                "drawdown": -13.82
+                "drawdown": -13.8
             },
             {
                 "date": "2022-02-25",
                 "price": 285.9,
-                "drawdown": -13.02
+                "drawdown": -13.0
             },
             {
                 "date": "2022-02-28",
                 "price": 287.32,
-                "drawdown": -12.59
+                "drawdown": -12.57
             },
             {
                 "date": "2022-03-01",
                 "price": 283.63,
-                "drawdown": -13.71
+                "drawdown": -13.69
             },
             {
                 "date": "2022-03-02",
                 "price": 288.67,
-                "drawdown": -12.18
+                "drawdown": -12.16
             },
             {
                 "date": "2022-03-03",
                 "price": 284.56,
-                "drawdown": -13.43
+                "drawdown": -13.41
             },
             {
                 "date": "2022-03-04",
                 "price": 278.73,
-                "drawdown": -15.2
+                "drawdown": -15.18
             },
             {
                 "date": "2022-03-07",
                 "price": 268.2,
-                "drawdown": -18.41
+                "drawdown": -18.39
             },
             {
                 "date": "2022-03-08",
                 "price": 265.26,
-                "drawdown": -19.3
+                "drawdown": -19.28
             },
             {
                 "date": "2022-03-09",
                 "price": 277.43,
-                "drawdown": -15.6
+                "drawdown": -15.58
             },
             {
                 "date": "2022-03-10",
                 "price": 274.63,
-                "drawdown": -16.45
+                "drawdown": -16.43
             },
             {
                 "date": "2022-03-11",
                 "price": 269.32,
-                "drawdown": -18.07
+                "drawdown": -18.05
             },
             {
                 "date": "2022-03-14",
                 "price": 265.83,
-                "drawdown": -19.13
+                "drawdown": -19.11
             },
             {
                 "date": "2022-03-15",
                 "price": 276.13,
-                "drawdown": -16.0
+                "drawdown": -15.98
             },
             {
                 "date": "2022-03-16",
                 "price": 283.09,
-                "drawdown": -13.88
+                "drawdown": -13.86
             },
             {
                 "date": "2022-03-17",
                 "price": 283.89,
-                "drawdown": -13.64
+                "drawdown": -13.61
             },
             {
                 "date": "2022-03-18",
                 "price": 288.9,
-                "drawdown": -12.11
+                "drawdown": -12.09
             },
             {
                 "date": "2022-03-21",
                 "price": 287.68,
-                "drawdown": -12.48
+                "drawdown": -12.46
             },
             {
                 "date": "2022-03-22",
                 "price": 292.39,
-                "drawdown": -11.05
+                "drawdown": -11.03
             },
             {
                 "date": "2022-03-23",
                 "price": 287.99,
-                "drawdown": -12.39
+                "drawdown": -12.37
             },
             {
                 "date": "2022-03-24",
                 "price": 292.43,
-                "drawdown": -11.04
+                "drawdown": -11.02
             },
             {
                 "date": "2022-03-25",
                 "price": 292.02,
-                "drawdown": -11.16
+                "drawdown": -11.14
             },
             {
                 "date": "2022-03-28",
                 "price": 298.77,
-                "drawdown": -9.11
+                "drawdown": -9.09
             },
             {
                 "date": "2022-03-29",
                 "price": 303.3,
-                "drawdown": -7.73
+                "drawdown": -7.71
             },
             {
                 "date": "2022-03-30",
                 "price": 301.81,
-                "drawdown": -8.18
+                "drawdown": -8.16
             },
             {
                 "date": "2022-03-31",
                 "price": 296.48,
-                "drawdown": -9.8
+                "drawdown": -9.78
             },
             {
                 "date": "2022-04-01",
                 "price": 297.54,
-                "drawdown": -9.48
+                "drawdown": -9.46
             },
             {
                 "date": "2022-04-04",
                 "price": 302.88,
-                "drawdown": -7.86
+                "drawdown": -7.84
             },
             {
                 "date": "2022-04-05",
                 "price": 298.95,
-                "drawdown": -9.05
+                "drawdown": -9.03
             },
             {
                 "date": "2022-04-06",
                 "price": 288.0,
-                "drawdown": -12.38
+                "drawdown": -12.36
             },
             {
                 "date": "2022-04-07",
                 "price": 289.8,
-                "drawdown": -11.84
+                "drawdown": -11.82
             },
             {
                 "date": "2022-04-08",
                 "price": 285.57,
-                "drawdown": -13.12
+                "drawdown": -13.1
             },
             {
                 "date": "2022-04-11",
                 "price": 274.31,
-                "drawdown": -16.55
+                "drawdown": -16.53
             },
             {
                 "date": "2022-04-12",
                 "price": 271.23,
-                "drawdown": -17.49
+                "drawdown": -17.47
             },
             {
                 "date": "2022-04-13",
                 "price": 276.58,
-                "drawdown": -15.86
+                "drawdown": -15.84
             },
             {
                 "date": "2022-04-14",
                 "price": 269.09,
-                "drawdown": -18.14
+                "drawdown": -18.12
             },
             {
                 "date": "2022-04-18",
                 "price": 269.75,
-                "drawdown": -17.94
+                "drawdown": -17.92
             },
             {
                 "date": "2022-04-19",
                 "price": 274.35,
-                "drawdown": -16.54
+                "drawdown": -16.52
             },
             {
                 "date": "2022-04-20",
                 "price": 275.37,
-                "drawdown": -16.23
+                "drawdown": -16.21
             },
             {
                 "date": "2022-04-21",
                 "price": 270.03,
-                "drawdown": -17.85
+                "drawdown": -17.83
             },
             {
                 "date": "2022-04-22",
                 "price": 263.51,
-                "drawdown": -19.84
+                "drawdown": -19.82
             },
             {
                 "date": "2022-04-25",
                 "price": 269.94,
-                "drawdown": -17.88
+                "drawdown": -17.86
             },
             {
                 "date": "2022-04-26",
                 "price": 259.85,
-                "drawdown": -20.95
+                "drawdown": -20.93
             },
             {
                 "date": "2022-04-27",
                 "price": 272.35,
-                "drawdown": -17.15
+                "drawdown": -17.13
             },
             {
                 "date": "2022-04-28",
                 "price": 278.51,
-                "drawdown": -15.27
+                "drawdown": -15.25
             },
             {
                 "date": "2022-04-29",
                 "price": 266.87,
-                "drawdown": -18.81
+                "drawdown": -18.79
             },
             {
                 "date": "2022-05-02",
                 "price": 273.55,
-                "drawdown": -16.78
+                "drawdown": -16.76
             },
             {
                 "date": "2022-05-03",
                 "price": 270.96,
-                "drawdown": -17.57
+                "drawdown": -17.55
             },
             {
                 "date": "2022-05-04",
                 "price": 278.85,
-                "drawdown": -15.17
+                "drawdown": -15.15
             },
             {
                 "date": "2022-05-05",
                 "price": 266.7,
-                "drawdown": -18.86
+                "drawdown": -18.84
             },
             {
                 "date": "2022-05-06",
                 "price": 264.18,
-                "drawdown": -19.63
+                "drawdown": -19.61
             },
             {
                 "date": "2022-05-09",
                 "price": 254.42,
-                "drawdown": -22.6
+                "drawdown": -22.58
             },
             {
                 "date": "2022-05-10",
                 "price": 259.15,
-                "drawdown": -21.16
+                "drawdown": -21.14
             },
             {
                 "date": "2022-05-11",
                 "price": 250.55,
-                "drawdown": -23.78
+                "drawdown": -23.76
             },
             {
                 "date": "2022-05-12",
                 "price": 245.55,
-                "drawdown": -25.3
+                "drawdown": -25.28
             },
             {
                 "date": "2022-05-13",
                 "price": 251.1,
-                "drawdown": -23.61
+                "drawdown": -23.59
             },
             {
                 "date": "2022-05-16",
                 "price": 251.46,
-                "drawdown": -23.5
+                "drawdown": -23.48
             },
             {
                 "date": "2022-05-17",
                 "price": 256.58,
-                "drawdown": -21.94
+                "drawdown": -21.92
             },
             {
                 "date": "2022-05-18",
                 "price": 244.9,
-                "drawdown": -25.5
+                "drawdown": -25.48
             },
             {
                 "date": "2022-05-19",
                 "price": 243.99,
-                "drawdown": -25.77
+                "drawdown": -25.76
             },
             {
                 "date": "2022-05-20",
                 "price": 243.43,
-                "drawdown": -25.94
+                "drawdown": -25.93
             },
             {
                 "date": "2022-05-23",
                 "price": 251.23,
-                "drawdown": -23.57
+                "drawdown": -23.55
             },
             {
                 "date": "2022-05-24",
                 "price": 250.24,
-                "drawdown": -23.87
+                "drawdown": -23.85
             },
             {
                 "date": "2022-05-25",
                 "price": 253.03,
-                "drawdown": -23.02
+                "drawdown": -23.0
             },
             {
                 "date": "2022-05-26",
                 "price": 256.29,
-                "drawdown": -22.03
+                "drawdown": -22.01
             },
             {
                 "date": "2022-05-27",
                 "price": 263.36,
-                "drawdown": -19.88
+                "drawdown": -19.86
             },
             {
                 "date": "2022-05-31",
                 "price": 262.04,
-                "drawdown": -20.28
+                "drawdown": -20.26
             },
             {
                 "date": "2022-06-01",
                 "price": 262.57,
-                "drawdown": -20.12
+                "drawdown": -20.1
             },
             {
                 "date": "2022-06-02",
                 "price": 264.65,
-                "drawdown": -19.49
+                "drawdown": -19.47
             },
             {
                 "date": "2022-06-03",
                 "price": 260.26,
-                "drawdown": -20.82
+                "drawdown": -20.8
             },
             {
                 "date": "2022-06-06",
                 "price": 259.04,
-                "drawdown": -21.19
+                "drawdown": -21.18
             },
             {
                 "date": "2022-06-07",
                 "price": 262.65,
-                "drawdown": -20.1
+                "drawdown": -20.08
             },
             {
                 "date": "2022-06-08",
                 "price": 260.64,
-                "drawdown": -20.71
+                "drawdown": -20.69
             },
             {
                 "date": "2022-06-09",
                 "price": 255.22,
-                "drawdown": -22.36
+                "drawdown": -22.34
             },
             {
                 "date": "2022-06-10",
                 "price": 243.85,
-                "drawdown": -25.82
+                "drawdown": -25.8
             },
             {
                 "date": "2022-06-13",
                 "price": 233.5,
-                "drawdown": -28.96
+                "drawdown": -28.95
             },
             {
                 "date": "2022-06-14",
                 "price": 235.65,
-                "drawdown": -28.31
+                "drawdown": -28.29
             },
             {
                 "date": "2022-06-15",
                 "price": 242.66,
-                "drawdown": -26.18
+                "drawdown": -26.16
             },
             {
                 "date": "2022-06-16",
                 "price": 236.12,
-                "drawdown": -28.17
+                "drawdown": -28.15
             },
             {
                 "date": "2022-06-17",
                 "price": 238.7,
-                "drawdown": -27.38
+                "drawdown": -27.37
             },
             {
                 "date": "2022-06-21",
                 "price": 244.57,
-                "drawdown": -25.6
+                "drawdown": -25.58
             },
             {
                 "date": "2022-06-22",
                 "price": 243.98,
-                "drawdown": -25.78
+                "drawdown": -25.76
             },
             {
                 "date": "2022-06-23",
                 "price": 249.5,
-                "drawdown": -24.1
+                "drawdown": -24.08
             },
             {
                 "date": "2022-06-24",
                 "price": 258.02,
-                "drawdown": -21.51
+                "drawdown": -21.49
             },
             {
                 "date": "2022-06-27",
                 "price": 255.32,
-                "drawdown": -22.33
+                "drawdown": -22.31
             },
             {
                 "date": "2022-06-28",
                 "price": 247.21,
-                "drawdown": -24.79
+                "drawdown": -24.78
             },
             {
                 "date": "2022-06-29",
                 "price": 250.85,
-                "drawdown": -23.69
+                "drawdown": -23.67
             },
             {
                 "date": "2022-06-30",
                 "price": 247.55,
-                "drawdown": -24.69
+                "drawdown": -24.67
             },
             {
                 "date": "2022-07-01",
                 "price": 250.2,
-                "drawdown": -23.88
+                "drawdown": -23.87
             },
             {
                 "date": "2022-07-05",
                 "price": 253.35,
-                "drawdown": -22.93
+                "drawdown": -22.91
             },
             {
                 "date": "2022-07-06",
                 "price": 256.59,
-                "drawdown": -21.94
+                "drawdown": -21.92
             },
             {
                 "date": "2022-07-07",
                 "price": 258.7,
-                "drawdown": -21.3
+                "drawdown": -21.28
             },
             {
                 "date": "2022-07-08",
                 "price": 257.99,
-                "drawdown": -21.51
+                "drawdown": -21.5
             },
             {
                 "date": "2022-07-11",
                 "price": 254.95,
-                "drawdown": -22.44
+                "drawdown": -22.42
             },
             {
                 "date": "2022-07-12",
                 "price": 244.5,
-                "drawdown": -25.62
+                "drawdown": -25.6
             },
             {
                 "date": "2022-07-13",
                 "price": 243.59,
-                "drawdown": -25.9
+                "drawdown": -25.88
             },
             {
                 "date": "2022-07-14",
                 "price": 244.9,
-                "drawdown": -25.5
+                "drawdown": -25.48
             },
             {
                 "date": "2022-07-15",
                 "price": 247.44,
-                "drawdown": -24.72
+                "drawdown": -24.71
             },
             {
                 "date": "2022-07-18",
                 "price": 245.06,
-                "drawdown": -25.45
+                "drawdown": -25.43
             },
             {
                 "date": "2022-07-19",
                 "price": 250.15,
-                "drawdown": -23.9
+                "drawdown": -23.88
             },
             {
                 "date": "2022-07-20",
                 "price": 252.79,
-                "drawdown": -23.1
+                "drawdown": -23.08
             },
             {
                 "date": "2022-07-21",
                 "price": 255.27,
-                "drawdown": -22.34
+                "drawdown": -22.32
             },
             {
                 "date": "2022-07-22",
                 "price": 250.95,
-                "drawdown": -23.66
+                "drawdown": -23.64
             },
             {
                 "date": "2022-07-25",
                 "price": 249.47,
-                "drawdown": -24.11
+                "drawdown": -24.09
             },
             {
                 "date": "2022-07-26",
                 "price": 242.79,
-                "drawdown": -26.14
+                "drawdown": -26.12
             },
             {
                 "date": "2022-07-27",
                 "price": 259.03,
-                "drawdown": -21.2
+                "drawdown": -21.18
             },
             {
                 "date": "2022-07-28",
                 "price": 266.42,
-                "drawdown": -18.95
+                "drawdown": -18.93
             },
             {
                 "date": "2022-07-29",
                 "price": 270.59,
-                "drawdown": -17.68
+                "drawdown": -17.66
             },
             {
                 "date": "2022-08-01",
                 "price": 267.96,
-                "drawdown": -18.48
+                "drawdown": -18.46
             },
             {
                 "date": "2022-08-02",
                 "price": 264.89,
-                "drawdown": -19.42
+                "drawdown": -19.4
             },
             {
                 "date": "2022-08-03",
                 "price": 272.26,
-                "drawdown": -17.17
+                "drawdown": -17.15
             },
             {
                 "date": "2022-08-04",
                 "price": 273.4,
-                "drawdown": -16.83
+                "drawdown": -16.81
             },
             {
                 "date": "2022-08-05",
                 "price": 272.68,
-                "drawdown": -17.05
+                "drawdown": -17.03
             },
             {
                 "date": "2022-08-08",
                 "price": 270.19,
-                "drawdown": -17.8
+                "drawdown": -17.78
             },
             {
                 "date": "2022-08-09",
                 "price": 272.1,
-                "drawdown": -17.22
+                "drawdown": -17.2
             },
             {
                 "date": "2022-08-10",
                 "price": 278.71,
-                "drawdown": -15.21
+                "drawdown": -15.19
             },
             {
                 "date": "2022-08-11",
                 "price": 276.65,
-                "drawdown": -15.84
+                "drawdown": -15.82
             },
             {
                 "date": "2022-08-12",
                 "price": 281.36,
-                "drawdown": -14.4
+                "drawdown": -14.38
             },
             {
                 "date": "2022-08-15",
                 "price": 282.86,
-                "drawdown": -13.95
+                "drawdown": -13.93
             },
             {
                 "date": "2022-08-16",
                 "price": 282.13,
-                "drawdown": -14.17
+                "drawdown": -14.15
             },
             {
                 "date": "2022-08-17",
                 "price": 281.39,
-                "drawdown": -14.4
+                "drawdown": -14.37
             },
             {
                 "date": "2022-08-18",
                 "price": 280.27,
-                "drawdown": -14.74
+                "drawdown": -14.72
             },
             {
                 "date": "2022-08-19",
                 "price": 276.39,
-                "drawdown": -15.92
+                "drawdown": -15.9
             },
             {
                 "date": "2022-08-22",
                 "price": 268.28,
-                "drawdown": -18.38
+                "drawdown": -18.36
             },
             {
                 "date": "2022-08-23",
                 "price": 267.01,
-                "drawdown": -18.77
+                "drawdown": -18.75
             },
             {
                 "date": "2022-08-24",
                 "price": 266.39,
-                "drawdown": -18.96
+                "drawdown": -18.94
             },
             {
                 "date": "2022-08-25",
                 "price": 269.34,
-                "drawdown": -18.06
+                "drawdown": -18.04
             },
             {
                 "date": "2022-08-26",
                 "price": 258.95,
-                "drawdown": -21.22
+                "drawdown": -21.2
             },
             {
                 "date": "2022-08-29",
                 "price": 256.19,
-                "drawdown": -22.06
+                "drawdown": -22.04
             },
             {
                 "date": "2022-08-30",
                 "price": 254.0,
-                "drawdown": -22.73
+                "drawdown": -22.71
             },
             {
                 "date": "2022-08-31",
                 "price": 252.55,
-                "drawdown": -23.17
+                "drawdown": -23.15
             },
             {
                 "date": "2022-09-01",
                 "price": 251.52,
-                "drawdown": -23.48
+                "drawdown": -23.46
             },
             {
                 "date": "2022-09-02",
                 "price": 247.33,
-                "drawdown": -24.76
+                "drawdown": -24.74
             },
             {
                 "date": "2022-09-06",
                 "price": 244.61,
-                "drawdown": -25.58
+                "drawdown": -25.57
             },
             {
                 "date": "2022-09-07",
                 "price": 249.29,
-                "drawdown": -24.16
+                "drawdown": -24.14
             },
             {
                 "date": "2022-09-08",
                 "price": 249.7,
-                "drawdown": -24.04
+                "drawdown": -24.02
             },
             {
                 "date": "2022-09-09",
                 "price": 255.44,
-                "drawdown": -22.29
+                "drawdown": -22.27
             },
             {
                 "date": "2022-09-12",
                 "price": 257.56,
-                "drawdown": -21.65
+                "drawdown": -21.63
             },
             {
                 "date": "2022-09-13",
                 "price": 243.4,
-                "drawdown": -25.95
+                "drawdown": -25.93
             },
             {
                 "date": "2022-09-14",
                 "price": 243.62,
-                "drawdown": -25.89
+                "drawdown": -25.87
             },
             {
                 "date": "2022-09-15",
                 "price": 237.01,
-                "drawdown": -27.9
+                "drawdown": -27.88
             },
             {
                 "date": "2022-09-16",
                 "price": 236.39,
-                "drawdown": -28.09
+                "drawdown": -28.07
             },
             {
                 "date": "2022-09-19",
                 "price": 236.18,
-                "drawdown": -28.15
+                "drawdown": -28.13
             },
             {
                 "date": "2022-09-20",
                 "price": 234.18,
-                "drawdown": -28.76
+                "drawdown": -28.74
             },
             {
                 "date": "2022-09-21",
                 "price": 230.8,
-                "drawdown": -29.79
+                "drawdown": -29.77
             },
             {
                 "date": "2022-09-22",
                 "price": 232.76,
-                "drawdown": -29.19
+                "drawdown": -29.17
             },
             {
                 "date": "2022-09-23",
                 "price": 229.81,
-                "drawdown": -30.09
+                "drawdown": -30.07
             },
             {
                 "date": "2022-09-26",
                 "price": 229.35,
-                "drawdown": -30.23
+                "drawdown": -30.21
             },
             {
                 "date": "2022-09-27",
                 "price": 228.35,
-                "drawdown": -30.53
+                "drawdown": -30.51
             },
             {
                 "date": "2022-09-28",
                 "price": 232.85,
-                "drawdown": -29.16
+                "drawdown": -29.15
             },
             {
                 "date": "2022-09-29",
                 "price": 229.4,
-                "drawdown": -30.21
+                "drawdown": -30.2
             },
             {
                 "date": "2022-09-30",
                 "price": 224.96,
-                "drawdown": -31.56
+                "drawdown": -31.55
             },
             {
                 "date": "2022-10-03",
                 "price": 232.53,
-                "drawdown": -29.26
+                "drawdown": -29.24
             },
             {
                 "date": "2022-10-04",
                 "price": 240.39,
-                "drawdown": -26.87
+                "drawdown": -26.85
             },
             {
                 "date": "2022-10-05",
                 "price": 240.7,
-                "drawdown": -26.77
+                "drawdown": -26.76
             },
             {
                 "date": "2022-10-06",
                 "price": 238.37,
-                "drawdown": -27.48
+                "drawdown": -27.47
             },
             {
                 "date": "2022-10-07",
                 "price": 226.25,
-                "drawdown": -31.17
+                "drawdown": -31.15
             },
             {
                 "date": "2022-10-10",
                 "price": 221.43,
-                "drawdown": -32.64
+                "drawdown": -32.62
             },
             {
                 "date": "2022-10-11",
                 "price": 217.72,
-                "drawdown": -33.77
+                "drawdown": -33.75
             },
             {
                 "date": "2022-10-12",
                 "price": 218.05,
-                "drawdown": -33.66
+                "drawdown": -33.65
             },
             {
                 "date": "2022-10-13",
                 "price": 226.25,
-                "drawdown": -31.17
+                "drawdown": -31.15
             },
             {
                 "date": "2022-10-14",
                 "price": 220.77,
-                "drawdown": -32.84
+                "drawdown": -32.82
             },
             {
                 "date": "2022-10-17",
                 "price": 229.43,
-                "drawdown": -30.2
+                "drawdown": -30.19
             },
             {
                 "date": "2022-10-18",
                 "price": 230.37,
-                "drawdown": -29.92
+                "drawdown": -29.9
             },
             {
                 "date": "2022-10-19",
                 "price": 228.42,
-                "drawdown": -30.51
+                "drawdown": -30.49
             },
             {
                 "date": "2022-10-20",
                 "price": 228.1,
-                "drawdown": -30.61
+                "drawdown": -30.59
             },
             {
                 "date": "2022-10-21",
                 "price": 233.86,
-                "drawdown": -28.86
+                "drawdown": -28.84
             },
             {
                 "date": "2022-10-24",
                 "price": 238.82,
-                "drawdown": -27.35
+                "drawdown": -27.33
             },
             {
                 "date": "2022-10-25",
                 "price": 242.11,
-                "drawdown": -26.35
+                "drawdown": -26.33
             },
             {
                 "date": "2022-10-26",
                 "price": 223.43,
-                "drawdown": -32.03
+                "drawdown": -32.01
             },
             {
                 "date": "2022-10-27",
                 "price": 219.02,
-                "drawdown": -33.37
+                "drawdown": -33.35
             },
             {
                 "date": "2022-10-28",
                 "price": 227.83,
-                "drawdown": -30.69
+                "drawdown": -30.67
             },
             {
                 "date": "2022-10-31",
                 "price": 224.21,
-                "drawdown": -31.79
+                "drawdown": -31.77
             },
             {
                 "date": "2022-11-01",
                 "price": 220.39,
-                "drawdown": -32.95
+                "drawdown": -32.94
             },
             {
                 "date": "2022-11-02",
                 "price": 212.59,
-                "drawdown": -35.33
+                "drawdown": -35.31
             },
             {
                 "date": "2022-11-03",
                 "price": 206.94,
-                "drawdown": -37.04
+                "drawdown": -37.03
             },
             {
                 "date": "2022-11-04",
                 "price": 213.84,
-                "drawdown": -34.95
+                "drawdown": -34.93
             },
             {
                 "date": "2022-11-07",
                 "price": 220.1,
-                "drawdown": -33.04
+                "drawdown": -33.02
             },
             {
                 "date": "2022-11-08",
                 "price": 221.07,
-                "drawdown": -32.75
+                "drawdown": -32.73
             },
             {
                 "date": "2022-11-09",
                 "price": 216.85,
-                "drawdown": -34.03
+                "drawdown": -34.01
             },
             {
                 "date": "2022-11-10",
                 "price": 234.69,
-                "drawdown": -28.6
+                "drawdown": -28.59
             },
             {
                 "date": "2022-11-11",
                 "price": 238.68,
-                "drawdown": -27.39
+                "drawdown": -27.37
             },
             {
                 "date": "2022-11-14",
                 "price": 233.31,
-                "drawdown": -29.02
+                "drawdown": -29.01
             },
             {
                 "date": "2022-11-15",
                 "price": 233.72,
-                "drawdown": -28.9
+                "drawdown": -28.88
             },
             {
                 "date": "2022-11-16",
                 "price": 234.14,
-                "drawdown": -28.77
+                "drawdown": -28.75
             },
             {
                 "date": "2022-11-17",
                 "price": 234.1,
-                "drawdown": -28.78
+                "drawdown": -28.76
             },
             {
                 "date": "2022-11-18",
                 "price": 233.65,
-                "drawdown": -28.92
+                "drawdown": -28.9
             },
             {
                 "date": "2022-11-21",
                 "price": 234.45,
-                "drawdown": -28.68
+                "drawdown": -28.66
             },
             {
                 "date": "2022-11-22",
                 "price": 237.34,
-                "drawdown": -27.8
+                "drawdown": -27.78
             },
             {
                 "date": "2022-11-23",
                 "price": 239.81,
-                "drawdown": -27.05
+                "drawdown": -27.03
             },
             {
                 "date": "2022-11-25",
                 "price": 239.72,
-                "drawdown": -27.07
+                "drawdown": -27.05
             },
             {
                 "date": "2022-11-28",
                 "price": 234.17,
-                "drawdown": -28.76
+                "drawdown": -28.74
             },
             {
                 "date": "2022-11-29",
                 "price": 232.79,
-                "drawdown": -29.18
+                "drawdown": -29.16
             },
             {
                 "date": "2022-11-30",
                 "price": 247.13,
-                "drawdown": -24.82
+                "drawdown": -24.8
             },
             {
                 "date": "2022-12-01",
                 "price": 246.7,
-                "drawdown": -24.95
+                "drawdown": -24.93
             },
             {
                 "date": "2022-12-02",
                 "price": 247.02,
-                "drawdown": -24.85
+                "drawdown": -24.83
             },
             {
                 "date": "2022-12-05",
                 "price": 242.35,
-                "drawdown": -26.27
+                "drawdown": -26.25
             },
             {
                 "date": "2022-12-06",
                 "price": 237.43,
-                "drawdown": -27.77
+                "drawdown": -27.75
             },
             {
                 "date": "2022-12-07",
                 "price": 236.7,
-                "drawdown": -27.99
+                "drawdown": -27.97
             },
             {
                 "date": "2022-12-08",
                 "price": 239.64,
-                "drawdown": -27.1
+                "drawdown": -27.08
             },
             {
                 "date": "2022-12-09",
                 "price": 237.72,
-                "drawdown": -27.68
+                "drawdown": -27.66
             },
             {
                 "date": "2022-12-12",
                 "price": 244.59,
-                "drawdown": -25.59
+                "drawdown": -25.57
             },
             {
                 "date": "2022-12-13",
                 "price": 248.86,
-                "drawdown": -24.29
+                "drawdown": -24.27
             },
             {
                 "date": "2022-12-14",
                 "price": 249.15,
-                "drawdown": -24.2
+                "drawdown": -24.19
             },
             {
                 "date": "2022-12-15",
                 "price": 241.2,
-                "drawdown": -26.62
+                "drawdown": -26.6
             },
             {
                 "date": "2022-12-16",
                 "price": 237.01,
-                "drawdown": -27.9
+                "drawdown": -27.88
             },
             {
                 "date": "2022-12-19",
                 "price": 232.9,
-                "drawdown": -29.15
+                "drawdown": -29.13
             },
             {
                 "date": "2022-12-20",
                 "price": 234.21,
-                "drawdown": -28.75
+                "drawdown": -28.73
             },
             {
                 "date": "2022-12-21",
                 "price": 236.76,
-                "drawdown": -27.97
+                "drawdown": -27.96
             },
             {
                 "date": "2022-12-22",
                 "price": 230.72,
-                "drawdown": -29.81
+                "drawdown": -29.79
             },
             {
                 "date": "2022-12-23",
                 "price": 231.24,
-                "drawdown": -29.65
+                "drawdown": -29.64
             },
             {
                 "date": "2022-12-27",
                 "price": 229.52,
-                "drawdown": -30.18
+                "drawdown": -30.16
             },
             {
                 "date": "2022-12-28",
                 "price": 227.17,
-                "drawdown": -30.89
+                "drawdown": -30.87
             },
             {
                 "date": "2022-12-29",
                 "price": 233.45,
-                "drawdown": -28.98
+                "drawdown": -28.96
             },
             {
                 "date": "2022-12-30",
                 "price": 232.29,
-                "drawdown": -29.33
+                "drawdown": -29.32
             },
             {
                 "date": "2023-01-03",
                 "price": 232.06,
-                "drawdown": -29.4
+                "drawdown": -29.39
             },
             {
                 "date": "2023-01-04",
                 "price": 221.91,
-                "drawdown": -32.49
+                "drawdown": -32.47
             },
             {
                 "date": "2023-01-05",
                 "price": 215.33,
-                "drawdown": -34.49
+                "drawdown": -34.48
             },
             {
                 "date": "2023-01-06",
                 "price": 217.87,
-                "drawdown": -33.72
+                "drawdown": -33.7
             },
             {
                 "date": "2023-01-09",
                 "price": 219.99,
-                "drawdown": -33.07
+                "drawdown": -33.06
             },
             {
                 "date": "2023-01-10",
                 "price": 221.67,
-                "drawdown": -32.56
+                "drawdown": -32.55
             },
             {
                 "date": "2023-01-11",
                 "price": 228.37,
-                "drawdown": -30.53
+                "drawdown": -30.51
             },
             {
                 "date": "2023-01-12",
                 "price": 231.03,
-                "drawdown": -29.72
+                "drawdown": -29.7
             },
             {
                 "date": "2023-01-13",
                 "price": 231.72,
-                "drawdown": -29.51
+                "drawdown": -29.49
             },
             {
                 "date": "2023-01-17",
                 "price": 232.81,
-                "drawdown": -29.17
+                "drawdown": -29.16
             },
             {
                 "date": "2023-01-18",
                 "price": 228.41,
-                "drawdown": -30.51
+                "drawdown": -30.5
             },
             {
                 "date": "2023-01-19",
                 "price": 224.65,
-                "drawdown": -31.66
+                "drawdown": -31.64
             },
             {
                 "date": "2023-01-20",
                 "price": 232.68,
-                "drawdown": -29.21
+                "drawdown": -29.2
             },
             {
                 "date": "2023-01-23",
                 "price": 234.97,
-                "drawdown": -28.52
+                "drawdown": -28.5
             },
             {
                 "date": "2023-01-24",
                 "price": 234.45,
-                "drawdown": -28.68
+                "drawdown": -28.66
             },
             {
                 "date": "2023-01-25",
                 "price": 233.06,
-                "drawdown": -29.1
+                "drawdown": -29.08
             },
             {
                 "date": "2023-01-26",
                 "price": 240.22,
-                "drawdown": -26.92
+                "drawdown": -26.9
             },
             {
                 "date": "2023-01-27",
                 "price": 240.37,
-                "drawdown": -26.87
+                "drawdown": -26.86
             },
             {
                 "date": "2023-01-30",
                 "price": 235.09,
-                "drawdown": -28.48
+                "drawdown": -28.46
             },
             {
                 "date": "2023-01-31",
                 "price": 240.03,
-                "drawdown": -26.98
+                "drawdown": -26.96
             },
             {
                 "date": "2023-02-01",
                 "price": 244.82,
-                "drawdown": -25.52
+                "drawdown": -25.5
             },
             {
                 "date": "2023-02-02",
                 "price": 256.3,
-                "drawdown": -22.03
+                "drawdown": -22.01
             },
             {
                 "date": "2023-02-03",
                 "price": 250.24,
-                "drawdown": -23.87
+                "drawdown": -23.85
             },
             {
                 "date": "2023-02-06",
                 "price": 248.71,
-                "drawdown": -24.34
+                "drawdown": -24.32
             },
             {
                 "date": "2023-02-07",
                 "price": 259.16,
-                "drawdown": -21.16
+                "drawdown": -21.14
             },
             {
                 "date": "2023-02-08",
                 "price": 258.36,
-                "drawdown": -21.4
+                "drawdown": -21.38
             },
             {
                 "date": "2023-02-09",
                 "price": 255.35,
-                "drawdown": -22.32
+                "drawdown": -22.3
             },
             {
                 "date": "2023-02-10",
                 "price": 254.84,
-                "drawdown": -22.47
+                "drawdown": -22.45
             },
             {
                 "date": "2023-02-13",
                 "price": 262.81,
-                "drawdown": -20.05
+                "drawdown": -20.03
             },
             {
                 "date": "2023-02-14",
                 "price": 263.63,
-                "drawdown": -19.8
+                "drawdown": -19.78
             },
             {
                 "date": "2023-02-15",
                 "price": 261.52,
-                "drawdown": -20.44
+                "drawdown": -20.42
             },
             {
                 "date": "2023-02-16",
                 "price": 254.56,
-                "drawdown": -22.56
+                "drawdown": -22.54
             },
             {
                 "date": "2023-02-17",
                 "price": 250.59,
-                "drawdown": -23.77
+                "drawdown": -23.75
             },
             {
                 "date": "2023-02-21",
                 "price": 245.35,
-                "drawdown": -25.36
+                "drawdown": -25.34
             },
             {
                 "date": "2023-02-22",
                 "price": 244.23,
-                "drawdown": -25.7
+                "drawdown": -25.68
             },
             {
                 "date": "2023-02-23",
                 "price": 247.39,
-                "drawdown": -24.74
+                "drawdown": -24.72
             },
             {
                 "date": "2023-02-24",
                 "price": 242.0,
-                "drawdown": -26.38
+                "drawdown": -26.36
             },
             {
                 "date": "2023-02-27",
                 "price": 242.92,
-                "drawdown": -26.1
+                "drawdown": -26.08
             },
             {
                 "date": "2023-02-28",
                 "price": 242.2,
-                "drawdown": -26.32
+                "drawdown": -26.3
             },
             {
                 "date": "2023-03-01",
                 "price": 239.14,
-                "drawdown": -27.25
+                "drawdown": -27.23
             },
             {
                 "date": "2023-03-02",
                 "price": 243.84,
-                "drawdown": -25.82
+                "drawdown": -25.8
             },
             {
                 "date": "2023-03-03",
                 "price": 247.9,
-                "drawdown": -24.58
+                "drawdown": -24.57
             },
             {
                 "date": "2023-03-06",
                 "price": 249.43,
-                "drawdown": -24.12
+                "drawdown": -24.1
             },
             {
                 "date": "2023-03-07",
                 "price": 246.79,
-                "drawdown": -24.92
+                "drawdown": -24.9
             },
             {
                 "date": "2023-03-08",
                 "price": 246.35,
-                "drawdown": -25.06
+                "drawdown": -25.04
             },
             {
                 "date": "2023-03-09",
                 "price": 245.01,
-                "drawdown": -25.46
+                "drawdown": -25.45
             },
             {
                 "date": "2023-03-10",
                 "price": 241.39,
-                "drawdown": -26.56
+                "drawdown": -26.55
             },
             {
                 "date": "2023-03-13",
                 "price": 246.57,
-                "drawdown": -24.99
+                "drawdown": -24.97
             },
             {
                 "date": "2023-03-14",
                 "price": 253.24,
-                "drawdown": -22.96
+                "drawdown": -22.94
             },
             {
                 "date": "2023-03-15",
                 "price": 257.75,
-                "drawdown": -21.59
+                "drawdown": -21.57
             },
             {
                 "date": "2023-03-16",
                 "price": 268.2,
-                "drawdown": -18.41
+                "drawdown": -18.39
             },
             {
                 "date": "2023-03-17",
                 "price": 271.34,
-                "drawdown": -17.45
+                "drawdown": -17.43
             },
             {
                 "date": "2023-03-20",
                 "price": 264.35,
-                "drawdown": -19.58
+                "drawdown": -19.56
             },
             {
                 "date": "2023-03-21",
                 "price": 265.85,
-                "drawdown": -19.12
+                "drawdown": -19.1
             },
             {
                 "date": "2023-03-22",
                 "price": 264.41,
-                "drawdown": -19.56
+                "drawdown": -19.54
             },
             {
                 "date": "2023-03-23",
                 "price": 269.62,
-                "drawdown": -17.98
+                "drawdown": -17.96
             },
             {
                 "date": "2023-03-24",
                 "price": 272.45,
-                "drawdown": -17.12
+                "drawdown": -17.1
             },
             {
                 "date": "2023-03-27",
                 "price": 268.38,
-                "drawdown": -18.35
+                "drawdown": -18.33
             },
             {
                 "date": "2023-03-28",
                 "price": 267.26,
-                "drawdown": -18.69
+                "drawdown": -18.67
             },
             {
                 "date": "2023-03-29",
                 "price": 272.39,
-                "drawdown": -17.13
+                "drawdown": -17.11
             },
             {
                 "date": "2023-03-30",
                 "price": 275.83,
-                "drawdown": -16.09
+                "drawdown": -16.07
             },
             {
                 "date": "2023-03-31",
                 "price": 279.95,
-                "drawdown": -14.83
+                "drawdown": -14.81
             },
             {
                 "date": "2023-04-03",
                 "price": 278.91,
-                "drawdown": -15.15
+                "drawdown": -15.13
             },
             {
                 "date": "2023-04-04",
                 "price": 278.87,
-                "drawdown": -15.16
+                "drawdown": -15.14
             },
             {
                 "date": "2023-04-05",
                 "price": 276.11,
-                "drawdown": -16.0
+                "drawdown": -15.98
             },
             {
                 "date": "2023-04-06",
                 "price": 283.16,
-                "drawdown": -13.86
+                "drawdown": -13.84
             },
             {
                 "date": "2023-04-10",
                 "price": 281.01,
-                "drawdown": -14.51
+                "drawdown": -14.49
             },
             {
                 "date": "2023-04-11",
                 "price": 274.64,
-                "drawdown": -16.45
+                "drawdown": -16.43
             },
             {
                 "date": "2023-04-12",
                 "price": 275.28,
-                "drawdown": -16.25
+                "drawdown": -16.23
             },
             {
                 "date": "2023-04-13",
                 "price": 281.45,
-                "drawdown": -14.38
+                "drawdown": -14.36
             },
             {
                 "date": "2023-04-14",
                 "price": 277.86,
-                "drawdown": -15.47
+                "drawdown": -15.45
             },
             {
                 "date": "2023-04-17",
                 "price": 280.44,
-                "drawdown": -14.68
+                "drawdown": -14.66
             },
             {
                 "date": "2023-04-18",
                 "price": 280.02,
-                "drawdown": -14.81
+                "drawdown": -14.79
             },
             {
                 "date": "2023-04-19",
                 "price": 280.1,
-                "drawdown": -14.79
+                "drawdown": -14.77
             },
             {
                 "date": "2023-04-20",
                 "price": 277.83,
-                "drawdown": -15.48
+                "drawdown": -15.46
             },
             {
                 "date": "2023-04-21",
                 "price": 277.49,
-                "drawdown": -15.58
+                "drawdown": -15.56
             },
             {
                 "date": "2023-04-24",
                 "price": 273.61,
-                "drawdown": -16.76
+                "drawdown": -16.74
             },
             {
                 "date": "2023-04-25",
                 "price": 267.45,
-                "drawdown": -18.64
+                "drawdown": -18.62
             },
             {
                 "date": "2023-04-26",
                 "price": 286.82,
-                "drawdown": -12.74
+                "drawdown": -12.72
             },
             {
                 "date": "2023-04-27",
                 "price": 296.0,
-                "drawdown": -9.95
+                "drawdown": -9.93
             },
             {
                 "date": "2023-04-28",
                 "price": 298.36,
-                "drawdown": -9.23
+                "drawdown": -9.21
             },
             {
                 "date": "2023-05-01",
                 "price": 296.71,
-                "drawdown": -9.74
+                "drawdown": -9.71
             },
             {
                 "date": "2023-05-02",
                 "price": 296.57,
-                "drawdown": -9.78
+                "drawdown": -9.76
             },
             {
                 "date": "2023-05-03",
                 "price": 295.59,
-                "drawdown": -10.08
+                "drawdown": -10.05
             },
             {
                 "date": "2023-05-04",
                 "price": 296.57,
-                "drawdown": -9.78
+                "drawdown": -9.76
             },
             {
                 "date": "2023-05-05",
                 "price": 301.66,
-                "drawdown": -8.23
+                "drawdown": -8.21
             },
             {
                 "date": "2023-05-08",
                 "price": 299.71,
-                "drawdown": -8.82
+                "drawdown": -8.8
             },
             {
                 "date": "2023-05-09",
                 "price": 298.11,
-                "drawdown": -9.31
+                "drawdown": -9.29
             },
             {
                 "date": "2023-05-10",
                 "price": 303.27,
-                "drawdown": -7.74
+                "drawdown": -7.72
             },
             {
                 "date": "2023-05-11",
                 "price": 301.13,
-                "drawdown": -8.39
+                "drawdown": -8.37
             },
             {
                 "date": "2023-05-12",
                 "price": 300.02,
-                "drawdown": -8.73
+                "drawdown": -8.71
             },
             {
                 "date": "2023-05-15",
                 "price": 300.5,
-                "drawdown": -8.58
+                "drawdown": -8.56
             },
             {
                 "date": "2023-05-16",
                 "price": 302.71,
-                "drawdown": -7.91
+                "drawdown": -7.89
             },
             {
                 "date": "2023-05-17",
                 "price": 305.58,
-                "drawdown": -7.04
+                "drawdown": -7.01
             },
             {
                 "date": "2023-05-18",
                 "price": 309.97,
-                "drawdown": -5.7
+                "drawdown": -5.68
             },
             {
                 "date": "2023-05-19",
                 "price": 309.8,
-                "drawdown": -5.75
+                "drawdown": -5.73
             },
             {
                 "date": "2023-05-22",
                 "price": 312.56,
-                "drawdown": -4.91
+                "drawdown": -4.89
             },
             {
                 "date": "2023-05-23",
                 "price": 306.8,
-                "drawdown": -6.67
+                "drawdown": -6.64
             },
             {
                 "date": "2023-05-24",
                 "price": 305.43,
-                "drawdown": -7.08
+                "drawdown": -7.06
             },
             {
                 "date": "2023-05-25",
                 "price": 317.18,
-                "drawdown": -3.51
+                "drawdown": -3.48
             },
             {
                 "date": "2023-05-26",
                 "price": 323.96,
-                "drawdown": -1.45
+                "drawdown": -1.42
             },
             {
                 "date": "2023-05-30",
                 "price": 322.32,
-                "drawdown": -1.94
+                "drawdown": -1.92
             },
             {
                 "date": "2023-05-31",
                 "price": 319.58,
-                "drawdown": -2.78
+                "drawdown": -2.75
             },
             {
                 "date": "2023-06-01",
                 "price": 323.66,
-                "drawdown": -1.54
+                "drawdown": -1.51
             },
             {
                 "date": "2023-06-02",
                 "price": 326.4,
-                "drawdown": -0.7
+                "drawdown": -0.68
             },
             {
                 "date": "2023-06-05",
                 "price": 326.93,
-                "drawdown": -0.54
+                "drawdown": -0.52
             },
             {
                 "date": "2023-06-06",
                 "price": 324.73,
-                "drawdown": -1.21
+                "drawdown": -1.19
             },
             {
                 "date": "2023-06-07",
                 "price": 314.7,
-                "drawdown": -4.26
+                "drawdown": -4.24
             },
             {
                 "date": "2023-06-08",
                 "price": 316.53,
-                "drawdown": -3.71
+                "drawdown": -3.68
             },
             {
                 "date": "2023-06-09",
                 "price": 318.02,
-                "drawdown": -3.25
+                "drawdown": -3.23
             },
             {
                 "date": "2023-06-12",
                 "price": 322.95,
-                "drawdown": -1.75
+                "drawdown": -1.73
             },
             {
                 "date": "2023-06-13",
                 "price": 325.32,
-                "drawdown": -1.03
+                "drawdown": -1.01
             },
             {
                 "date": "2023-06-14",
                 "price": 328.29,
-                "drawdown": -0.13
+                "drawdown": -0.1
             },
             {
                 "date": "2023-06-15",
@@ -8825,7 +8820,7 @@
             },
             {
                 "date": "2023-12-06",
-                "price": 360.4,
+                "price": 360.39,
                 "drawdown": -3.63
             },
             {
@@ -10500,7 +10495,7 @@
             },
             {
                 "date": "2025-04-09",
-                "price": 385.22,
+                "price": 385.21,
                 "drawdown": -16.0
             },
             {
@@ -10750,7 +10745,7 @@
             },
             {
                 "date": "2025-06-23",
-                "price": 480.32,
+                "price": 480.31,
                 "drawdown": 0.0
             },
             {
@@ -11200,7 +11195,7 @@
             },
             {
                 "date": "2025-10-29",
-                "price": 536.1,
+                "price": 536.09,
                 "drawdown": -0.1
             },
             {
@@ -12597,6 +12592,11 @@
                 "date": "2026-12-09",
                 "price": 457.89,
                 "drawdown": -17.46
+            },
+            {
+                "date": "2026-12-10",
+                "price": 441.6,
+                "drawdown": -20.39
             }
         ],
         "financials": {
@@ -12612,10 +12612,10 @@
     {
         "symbol": "GOOGL",
         "name": "Alphabet Inc.",
-        "price": 282.54,
-        "change": -0.34,
-        "change_percent": -0.12,
-        "market_cap": 3473546865051.2695,
+        "price": 271.98,
+        "change": 2.11,
+        "change_percent": 0.78,
+        "market_cap": 3343722255065.918,
         "description": "Alphabet Inc. is the holding company for Google, the world's leading search engine and digital advertising platform. Its vast ecosystem includes YouTube, Android, Chrome, and Google Cloud, which provides enterprise infrastructure services. The company invests heavily in AI research (DeepMind) and 'Other Bets' ventures like Waymo autonomous driving.",
         "ceo": "Mr. Sundar  Pichai",
         "hq": "Mountain View, CA, United States",
@@ -12625,193 +12625,188 @@
         "industry": "Internet Content & Information",
         "profit_margin": 50.03,
         "roe": 44.29,
-        "target_price": 392.67126,
+        "target_price": 392.16037,
         "high_52": 408.61,
         "low_52": 262.73,
         "beta": 1.2,
-        "sharpe_ratio": 0.44,
-        "sortino_ratio": 0.65,
+        "sharpe_ratio": 0.43,
+        "sortino_ratio": 0.63,
         "max_drawdown_pct": -43.63,
         "full_history": [
             {
-                "date": "2021-12-10",
-                "price": 146.49,
-                "drawdown": 0.0
-            },
-            {
                 "date": "2021-12-13",
                 "price": 144.34,
-                "drawdown": -1.47
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
                 "price": 142.44,
-                "drawdown": -2.76
+                "drawdown": -1.32
             },
             {
                 "date": "2021-12-15",
                 "price": 144.95,
-                "drawdown": -1.05
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-16",
                 "price": 142.97,
-                "drawdown": -2.4
+                "drawdown": -1.37
             },
             {
                 "date": "2021-12-17",
                 "price": 140.28,
-                "drawdown": -4.24
+                "drawdown": -3.22
             },
             {
                 "date": "2021-12-20",
                 "price": 140.16,
-                "drawdown": -4.32
+                "drawdown": -3.3
             },
             {
                 "date": "2021-12-21",
                 "price": 142.01,
-                "drawdown": -3.06
+                "drawdown": -2.03
             },
             {
                 "date": "2021-12-22",
                 "price": 144.92,
-                "drawdown": -1.07
+                "drawdown": -0.02
             },
             {
                 "date": "2021-12-23",
                 "price": 145.42,
-                "drawdown": -0.73
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-27",
                 "price": 146.4,
-                "drawdown": -0.06
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-28",
                 "price": 145.19,
-                "drawdown": -0.89
+                "drawdown": -0.83
             },
             {
                 "date": "2021-12-29",
                 "price": 145.16,
-                "drawdown": -0.91
+                "drawdown": -0.85
             },
             {
                 "date": "2021-12-30",
                 "price": 144.71,
-                "drawdown": -1.22
+                "drawdown": -1.15
             },
             {
                 "date": "2021-12-31",
                 "price": 143.38,
-                "drawdown": -2.12
+                "drawdown": -2.06
             },
             {
                 "date": "2022-01-03",
                 "price": 143.51,
-                "drawdown": -2.03
+                "drawdown": -1.97
             },
             {
                 "date": "2022-01-04",
                 "price": 142.93,
-                "drawdown": -2.43
+                "drawdown": -2.37
             },
             {
                 "date": "2022-01-05",
                 "price": 136.37,
-                "drawdown": -6.91
+                "drawdown": -6.85
             },
             {
                 "date": "2022-01-06",
                 "price": 136.34,
-                "drawdown": -6.93
+                "drawdown": -6.87
             },
             {
                 "date": "2022-01-07",
                 "price": 135.62,
-                "drawdown": -7.42
+                "drawdown": -7.36
             },
             {
                 "date": "2022-01-10",
                 "price": 137.26,
-                "drawdown": -6.3
+                "drawdown": -6.24
             },
             {
                 "date": "2022-01-11",
                 "price": 138.31,
-                "drawdown": -5.58
+                "drawdown": -5.53
             },
             {
                 "date": "2022-01-12",
                 "price": 139.99,
-                "drawdown": -4.44
+                "drawdown": -4.38
             },
             {
                 "date": "2022-01-13",
                 "price": 137.17,
-                "drawdown": -6.36
+                "drawdown": -6.3
             },
             {
                 "date": "2022-01-14",
                 "price": 138.06,
-                "drawdown": -5.75
+                "drawdown": -5.7
             },
             {
                 "date": "2022-01-18",
                 "price": 134.61,
-                "drawdown": -8.11
+                "drawdown": -8.05
             },
             {
                 "date": "2022-01-19",
                 "price": 133.74,
-                "drawdown": -8.7
+                "drawdown": -8.65
             },
             {
                 "date": "2022-01-20",
                 "price": 131.95,
-                "drawdown": -9.93
+                "drawdown": -9.87
             },
             {
                 "date": "2022-01-21",
                 "price": 129.02,
-                "drawdown": -11.93
+                "drawdown": -11.87
             },
             {
                 "date": "2022-01-24",
                 "price": 129.47,
-                "drawdown": -11.62
+                "drawdown": -11.56
             },
             {
                 "date": "2022-01-25",
                 "price": 125.64,
-                "drawdown": -14.23
+                "drawdown": -14.18
             },
             {
                 "date": "2022-01-26",
                 "price": 127.92,
-                "drawdown": -12.68
+                "drawdown": -12.62
             },
             {
                 "date": "2022-01-27",
                 "price": 127.69,
-                "drawdown": -12.83
+                "drawdown": -12.78
             },
             {
                 "date": "2022-01-28",
                 "price": 131.99,
-                "drawdown": -9.9
+                "drawdown": -9.84
             },
             {
                 "date": "2022-01-31",
                 "price": 133.92,
-                "drawdown": -8.58
+                "drawdown": -8.52
             },
             {
                 "date": "2022-02-01",
                 "price": 136.24,
-                "drawdown": -7.0
+                "drawdown": -6.94
             },
             {
                 "date": "2022-02-02",
@@ -18902,6 +18897,11 @@
                 "date": "2026-12-09",
                 "price": 282.54,
                 "drawdown": -29.68
+            },
+            {
+                "date": "2026-12-10",
+                "price": 271.98,
+                "drawdown": -32.31
             }
         ],
         "financials": {
@@ -18917,10 +18917,10 @@
     {
         "symbol": "AMZN",
         "name": "Amazon.com, Inc.",
-        "price": 257.55,
-        "change": 0.76,
-        "change_percent": 0.29,
-        "market_cap": 2784923638713.983,
+        "price": 249.89,
+        "change": 0.44,
+        "change_percent": 0.18,
+        "market_cap": 2702095124686.524,
         "description": "Amazon.com, Inc. is a global leader in e-commerce, cloud computing, digital streaming, and artificial intelligence. It operates the world's largest online marketplace and logistics network, while its Amazon Web Services (AWS) division is the leading provider of on-demand cloud computing platforms to individuals, companies, and governments.",
         "ceo": "Mr. Andrew R. Jassy",
         "hq": "Seattle, WA, United States",
@@ -18935,23 +18935,18 @@
         "low_52": 196.0,
         "beta": 1.46,
         "sharpe_ratio": 0.29,
-        "sortino_ratio": 0.45,
+        "sortino_ratio": 0.44,
         "max_drawdown_pct": -52.79,
         "full_history": [
             {
-                "date": "2021-12-10",
-                "price": 172.21,
-                "drawdown": 0.0
-            },
-            {
                 "date": "2021-12-13",
                 "price": 169.57,
-                "drawdown": -1.53
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
                 "price": 169.09,
-                "drawdown": -1.81
+                "drawdown": -0.28
             },
             {
                 "date": "2021-12-15",
@@ -25207,6 +25202,11 @@
                 "date": "2026-12-09",
                 "price": 257.55,
                 "drawdown": -9.32
+            },
+            {
+                "date": "2026-12-10",
+                "price": 249.89,
+                "drawdown": -12.02
             }
         ],
         "financials": {
@@ -25222,10 +25222,10 @@
     {
         "symbol": "TSLA",
         "name": "Tesla, Inc.",
-        "price": 349.02,
-        "change": -2.44,
-        "change_percent": -0.69,
-        "market_cap": 1379591534886.6243,
+        "price": 347.87,
+        "change": 1.62,
+        "change_percent": 0.47,
+        "market_cap": 1375045887374.444,
         "description": "Tesla, Inc. designs, develops, manufactures, and sells electric vehicles and energy generation and storage systems. It is the world's most valuable automaker, known for its Model 3, Model Y, and Cybertruck, as well as its proprietary Supercharger network. The company also focuses on self-driving software and renewable energy solutions through SolarCity.",
         "ceo": "Mr. Elon R. Musk",
         "hq": "Austin, TX, United States",
@@ -25239,54 +25239,49 @@
         "high_52": 498.83,
         "low_52": 297.38,
         "beta": 1.71,
-        "sharpe_ratio": 0.24,
-        "sortino_ratio": 0.37,
+        "sharpe_ratio": 0.26,
+        "sortino_ratio": 0.39,
         "max_drawdown_pct": -72.97,
         "full_history": [
             {
-                "date": "2021-12-10",
-                "price": 339.01,
-                "drawdown": 0.0
-            },
-            {
                 "date": "2021-12-13",
                 "price": 322.14,
-                "drawdown": -4.98
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
                 "price": 319.5,
-                "drawdown": -5.75
+                "drawdown": -0.82
             },
             {
                 "date": "2021-12-15",
                 "price": 325.33,
-                "drawdown": -4.04
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-16",
                 "price": 308.97,
-                "drawdown": -8.86
+                "drawdown": -5.03
             },
             {
                 "date": "2021-12-17",
                 "price": 310.86,
-                "drawdown": -8.3
+                "drawdown": -4.45
             },
             {
                 "date": "2021-12-20",
                 "price": 299.98,
-                "drawdown": -11.51
+                "drawdown": -7.79
             },
             {
                 "date": "2021-12-21",
                 "price": 312.84,
-                "drawdown": -7.72
+                "drawdown": -3.84
             },
             {
                 "date": "2021-12-22",
                 "price": 336.29,
-                "drawdown": -0.8
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-23",
@@ -31512,6 +31507,11 @@
                 "date": "2026-12-09",
                 "price": 349.02,
                 "drawdown": -28.75
+            },
+            {
+                "date": "2026-12-10",
+                "price": 347.87,
+                "drawdown": -28.99
             }
         ],
         "financials": {
@@ -31527,10 +31527,10 @@
     {
         "symbol": "NVDA",
         "name": "NVIDIA Corporation",
-        "price": 132.82,
-        "change": -1.57,
-        "change_percent": -1.17,
-        "market_cap": 3207204716857.91,
+        "price": 125.57,
+        "change": 0.42,
+        "change_percent": 0.34,
+        "market_cap": 3032138782630.9204,
         "description": "NVIDIA Corporation is the global leader in visual computing and artificial intelligence. Originally focused on PC graphics, the company has pivoted to become the dominant supplier of high-performance GPUs for AI data centers, autonomous vehicles, and professional visualization. Its CUDA software platform creates a formidable moat in accelerated computing.",
         "ceo": "Mr. Jen-Hsun  Huang",
         "hq": "Santa Clara, CA, United States",
@@ -31540,28 +31540,23 @@
         "industry": "Semiconductors",
         "profit_margin": 62.53,
         "roe": 117.36,
-        "target_price": 235.6312,
+        "target_price": 232.59729,
         "high_52": 243.37,
         "low_52": 124.5,
         "beta": 2.32,
-        "sharpe_ratio": 0.74,
-        "sortino_ratio": 1.2,
+        "sharpe_ratio": 0.75,
+        "sortino_ratio": 1.21,
         "max_drawdown_pct": -63.69,
         "full_history": [
             {
-                "date": "2021-12-10",
-                "price": 30.02,
-                "drawdown": 0.0
-            },
-            {
                 "date": "2021-12-13",
                 "price": 28.0,
-                "drawdown": -6.73
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
                 "price": 28.17,
-                "drawdown": -6.16
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-15",
@@ -33745,8 +33740,8 @@
             },
             {
                 "date": "2023-09-12",
-                "price": 44.66,
-                "drawdown": -9.1
+                "price": 44.67,
+                "drawdown": -9.08
             },
             {
                 "date": "2023-09-13",
@@ -36165,8 +36160,8 @@
             },
             {
                 "date": "2025-08-18",
-                "price": 181.27,
-                "drawdown": -0.63
+                "price": 181.28,
+                "drawdown": -0.62
             },
             {
                 "date": "2025-08-19",
@@ -37085,7 +37080,7 @@
             },
             {
                 "date": "2026-05-12",
-                "price": 219.93,
+                "price": 219.92,
                 "drawdown": 0.0
             },
             {
@@ -37817,6 +37812,11 @@
                 "date": "2026-12-09",
                 "price": 132.82,
                 "drawdown": -44.39
+            },
+            {
+                "date": "2026-12-10",
+                "price": 125.57,
+                "drawdown": -47.43
             }
         ],
         "financials": {
@@ -37832,10 +37832,10 @@
     {
         "symbol": "META",
         "name": "Meta Platforms, Inc.",
-        "price": 651.17,
-        "change": 2.17,
-        "change_percent": 0.33,
-        "market_cap": 1664547573030.2463,
+        "price": 649.34,
+        "change": 6.81,
+        "change_percent": 1.06,
+        "market_cap": 1659869763872.0771,
         "description": "Meta Platforms, Inc. builds technologies that help people connect, find communities, and grow businesses. Its Family of Apps includes Facebook, Instagram, WhatsApp, and Messenger, which generate significant revenue through digital advertising. The company is also investing heavily in Reality Labs to develop augmented and virtual reality hardware for the Metaverse.",
         "ceo": "Mr. Mark Elliot Zuckerberg",
         "hq": "Menlo Park, CA, United States",
@@ -37849,15 +37849,10 @@
         "high_52": 779.82,
         "low_52": 520.26,
         "beta": 1.26,
-        "sharpe_ratio": 0.45,
-        "sortino_ratio": 0.6,
+        "sharpe_ratio": 0.44,
+        "sortino_ratio": 0.59,
         "max_drawdown_pct": -74.32,
         "full_history": [
-            {
-                "date": "2021-12-10",
-                "price": 326.62,
-                "drawdown": 0.0
-            },
             {
                 "date": "2021-12-13",
                 "price": 331.32,
@@ -40655,8 +40650,8 @@
             },
             {
                 "date": "2024-03-06",
-                "price": 491.9,
-                "drawdown": -1.24
+                "price": 491.91,
+                "drawdown": -1.23
             },
             {
                 "date": "2024-03-07",
@@ -40850,8 +40845,8 @@
             },
             {
                 "date": "2024-05-01",
-                "price": 435.49,
-                "drawdown": -16.71
+                "price": 435.48,
+                "drawdown": -16.72
             },
             {
                 "date": "2024-05-02",
@@ -41815,7 +41810,7 @@
             },
             {
                 "date": "2025-02-07",
-                "price": 710.45,
+                "price": 710.44,
                 "drawdown": 0.0
             },
             {
@@ -44122,6 +44117,11 @@
                 "date": "2026-12-09",
                 "price": 651.17,
                 "drawdown": -17.24
+            },
+            {
+                "date": "2026-12-10",
+                "price": 649.34,
+                "drawdown": -17.47
             }
         ],
         "financials": {
@@ -44137,10 +44137,10 @@
     {
         "symbol": "NFLX",
         "name": "Netflix, Inc.",
-        "price": 59.94,
-        "change": 0.09,
-        "change_percent": 0.15,
-        "market_cap": 246133168986.63953,
+        "price": 59.99,
+        "change": 0.39,
+        "change_percent": 0.65,
+        "market_cap": 246338497813.3017,
         "description": "Netflix, Inc. provides entertainment services. It offers TV series, documentaries, feature films, and mobile games across a wide variety of genres and languages. The company pioneered the subscription video-on-demand model and invests heavily in producing original content to retain its massive global subscriber base.",
         "ceo": "Mr. Theodore A. Sarandos",
         "hq": "Los Gatos, CA, United States",
@@ -44150,53 +44150,48 @@
         "industry": "Entertainment",
         "profit_margin": 29.69,
         "roe": 53.46,
-        "target_price": 84.08182,
+        "target_price": 84.10455,
         "high_52": 108.95,
         "low_52": 56.56,
         "beta": 1.59,
         "sharpe_ratio": 0.13,
-        "sortino_ratio": 0.16,
+        "sortino_ratio": 0.17,
         "max_drawdown_pct": -72.91,
         "full_history": [
             {
-                "date": "2021-12-10",
-                "price": 61.17,
-                "drawdown": 0.0
-            },
-            {
                 "date": "2021-12-13",
                 "price": 60.46,
-                "drawdown": -1.16
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
                 "price": 59.8,
-                "drawdown": -2.24
+                "drawdown": -1.09
             },
             {
                 "date": "2021-12-15",
                 "price": 60.5,
-                "drawdown": -1.1
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-16",
                 "price": 59.11,
-                "drawdown": -3.37
+                "drawdown": -2.3
             },
             {
                 "date": "2021-12-17",
                 "price": 58.67,
-                "drawdown": -4.09
+                "drawdown": -3.02
             },
             {
                 "date": "2021-12-20",
                 "price": 59.37,
-                "drawdown": -2.94
+                "drawdown": -1.87
             },
             {
                 "date": "2021-12-21",
                 "price": 60.49,
-                "drawdown": -1.11
+                "drawdown": -0.02
             },
             {
                 "date": "2021-12-22",
@@ -50427,6 +50422,11 @@
                 "date": "2026-12-09",
                 "price": 59.94,
                 "drawdown": -55.24
+            },
+            {
+                "date": "2026-12-10",
+                "price": 59.99,
+                "drawdown": -55.2
             }
         ],
         "financials": {
@@ -50442,10 +50442,10 @@
     {
         "symbol": "JPM",
         "name": "JP Morgan Chase & Co.",
-        "price": 312.69,
-        "change": 0.69,
-        "change_percent": 0.22,
-        "market_cap": 830382543852.6316,
+        "price": 303.18,
+        "change": -0.02,
+        "change_percent": -0.01,
+        "market_cap": 805127671488.355,
         "description": "JPMorgan Chase & Co. is a leading global financial services firm and the largest bank in the United States. It operates across four major segments: Consumer & Community Banking, Corporate & Investment Bank, Commercial Banking, and Asset & Wealth Management. The firm serves millions of customers and many of the world's most prominent corporate, institutional, and government clients.",
         "ceo": "Mr. James  Dimon",
         "hq": "New York, NY, United States",
@@ -50459,29 +50459,24 @@
         "high_52": 366.5,
         "low_52": 279.1,
         "beta": 1.03,
-        "sharpe_ratio": 0.61,
-        "sortino_ratio": 0.85,
+        "sharpe_ratio": 0.6,
+        "sortino_ratio": 0.82,
         "max_drawdown_pct": -37.93,
         "full_history": [
             {
-                "date": "2021-12-10",
-                "price": 141.17,
-                "drawdown": 0.0
-            },
-            {
                 "date": "2021-12-13",
                 "price": 139.49,
-                "drawdown": -1.19
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
                 "price": 140.56,
-                "drawdown": -0.43
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-15",
                 "price": 139.51,
-                "drawdown": -1.18
+                "drawdown": -0.75
             },
             {
                 "date": "2021-12-16",
@@ -54220,7 +54215,7 @@
             },
             {
                 "date": "2024-12-06",
-                "price": 237.66,
+                "price": 237.65,
                 "drawdown": -1.17
             },
             {
@@ -56732,6 +56727,11 @@
                 "date": "2026-12-09",
                 "price": 312.69,
                 "drawdown": -13.95
+            },
+            {
+                "date": "2026-12-10",
+                "price": 303.18,
+                "drawdown": -16.56
             }
         ],
         "financials": {
@@ -56747,10 +56747,10 @@
     {
         "symbol": "BAC",
         "name": "Bank of America Corporation",
-        "price": 46.44,
-        "change": -0.04,
-        "change_percent": -0.09,
-        "market_cap": 320445696762.64496,
+        "price": 45.32,
+        "change": -0.03,
+        "change_percent": -0.07,
+        "market_cap": 312717470046.1433,
         "description": "Bank of America Corporation provides a diverse range of banking and financial products and services. It serves individual consumers, small and middle-market businesses, and large corporations with a full suite of banking, investing, asset management, and other financial and risk management products and services.",
         "ceo": "Mr. Brian Thomas Moynihan",
         "hq": "Charlotte, NC, United States",
@@ -56762,31 +56762,26 @@
         "roe": 10.73,
         "target_price": 61.58696,
         "high_52": 65.23,
-        "low_52": 45.95,
+        "low_52": 45.25,
         "beta": 1.19,
         "sharpe_ratio": 0.11,
-        "sortino_ratio": 0.16,
+        "sortino_ratio": 0.15,
         "max_drawdown_pct": -46.63,
         "full_history": [
             {
-                "date": "2021-12-10",
-                "price": 39.31,
-                "drawdown": 0.0
-            },
-            {
                 "date": "2021-12-13",
                 "price": 38.48,
-                "drawdown": -2.11
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
                 "price": 38.97,
-                "drawdown": -0.86
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-15",
                 "price": 38.8,
-                "drawdown": -1.3
+                "drawdown": -0.44
             },
             {
                 "date": "2021-12-16",
@@ -63037,6 +63032,11 @@
                 "date": "2026-12-09",
                 "price": 46.44,
                 "drawdown": -27.49
+            },
+            {
+                "date": "2026-12-10",
+                "price": 45.32,
+                "drawdown": -29.24
             }
         ],
         "financials": {
@@ -63052,10 +63052,10 @@
     {
         "symbol": "V",
         "name": "Visa Inc.",
-        "price": 439.72,
-        "change": -0.18,
-        "change_percent": -0.04,
-        "market_cap": 820429601143.028,
+        "price": 430.51,
+        "change": 0.21,
+        "change_percent": 0.05,
+        "market_cap": 802599463353.9668,
         "description": "Visa Inc. operates the world's largest retail electronic payments network. The company facilitates digital payments across more than 200 countries and territories among consumers, merchants, financial institutions, and government entities. Visa does not issue cards or extend credit but processes transactions through its secure global network.",
         "ceo": "Mr. Ryan M. McInerney",
         "hq": "San Francisco, CA, United States",
@@ -63065,33 +63065,28 @@
         "industry": "Credit Services",
         "profit_margin": 51.2,
         "roe": 63.51,
-        "target_price": 456.97263,
+        "target_price": 458.28842,
         "high_52": 442.23,
         "low_52": 293.89,
         "beta": 0.77,
-        "sharpe_ratio": 0.62,
-        "sortino_ratio": 0.9,
+        "sharpe_ratio": 0.61,
+        "sortino_ratio": 0.88,
         "max_drawdown_pct": -24.14,
         "full_history": [
             {
-                "date": "2021-12-10",
-                "price": 205.45,
-                "drawdown": 0.0
-            },
-            {
                 "date": "2021-12-13",
                 "price": 203.16,
-                "drawdown": -1.11
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
                 "price": 202.16,
-                "drawdown": -1.6
+                "drawdown": -0.49
             },
             {
                 "date": "2021-12-15",
                 "price": 204.4,
-                "drawdown": -0.51
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-16",
@@ -63130,7 +63125,7 @@
             },
             {
                 "date": "2021-12-28",
-                "price": 209.92,
+                "price": 209.93,
                 "drawdown": 0.0
             },
             {
@@ -65670,7 +65665,7 @@
             },
             {
                 "date": "2024-01-05",
-                "price": 253.91,
+                "price": 253.9,
                 "drawdown": -1.03
             },
             {
@@ -67665,7 +67660,7 @@
             },
             {
                 "date": "2025-08-11",
-                "price": 332.03,
+                "price": 332.04,
                 "drawdown": -10.02
             },
             {
@@ -69342,6 +69337,11 @@
                 "date": "2026-12-09",
                 "price": 439.72,
                 "drawdown": 0.0
+            },
+            {
+                "date": "2026-12-10",
+                "price": 430.51,
+                "drawdown": -2.09
             }
         ],
         "financials": {
@@ -69357,10 +69357,10 @@
     {
         "symbol": "MA",
         "name": "Mastercard Incorporated",
-        "price": 676.7,
-        "change": -0.11,
-        "change_percent": -0.02,
-        "market_cap": 589524886978.274,
+        "price": 663.34,
+        "change": -0.66,
+        "change_percent": -0.1,
+        "market_cap": 577885986856.6029,
         "description": "Mastercard Incorporated is a technology company in the global payments industry. It connects consumers, financial institutions, merchants, governments, and businesses worldwide, enabling them to use electronic forms of payment. The company generates revenue by charging fees for processing transactions on its network.",
         "ceo": "Mr. Michael  Miebach",
         "hq": "Purchase, NY, United States",
@@ -69370,33 +69370,28 @@
         "industry": "Credit Services",
         "profit_margin": 46.73,
         "roe": 231.37,
-        "target_price": 731.58374,
+        "target_price": 732.20874,
         "high_52": 682.16,
         "low_52": 464.52,
         "beta": 0.75,
         "sharpe_ratio": 0.54,
-        "sortino_ratio": 0.76,
+        "sortino_ratio": 0.75,
         "max_drawdown_pct": -28.25,
         "full_history": [
             {
-                "date": "2021-12-10",
-                "price": 339.64,
-                "drawdown": 0.0
-            },
-            {
                 "date": "2021-12-13",
                 "price": 335.16,
-                "drawdown": -1.32
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
                 "price": 330.54,
-                "drawdown": -2.68
+                "drawdown": -1.38
             },
             {
                 "date": "2021-12-15",
                 "price": 336.17,
-                "drawdown": -1.02
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-16",
@@ -71190,7 +71185,7 @@
             },
             {
                 "date": "2023-05-22",
-                "price": 376.62,
+                "price": 376.61,
                 "drawdown": -2.33
             },
             {
@@ -73835,7 +73830,7 @@
             },
             {
                 "date": "2025-07-02",
-                "price": 556.44,
+                "price": 556.45,
                 "drawdown": -4.95
             },
             {
@@ -74430,7 +74425,7 @@
             },
             {
                 "date": "2025-12-19",
-                "price": 568.57,
+                "price": 568.58,
                 "drawdown": -4.34
             },
             {
@@ -75647,6 +75642,11 @@
                 "date": "2026-12-09",
                 "price": 676.7,
                 "drawdown": -0.11
+            },
+            {
+                "date": "2026-12-10",
+                "price": 663.34,
+                "drawdown": -2.08
             }
         ],
         "financials": {
@@ -75662,10 +75662,10 @@
     {
         "symbol": "JNJ",
         "name": "Johnson & Johnson",
-        "price": 266.58,
-        "change": 0.59,
-        "change_percent": 0.22,
-        "market_cap": 641740738385.5571,
+        "price": 257.19,
+        "change": -1.18,
+        "change_percent": -0.46,
+        "market_cap": 619136133189.7623,
         "description": "Johnson & Johnson is a diversified healthcare giant that researches, develops, manufactures, and sells a broad range of products in the healthcare field. Its business is divided into Innovative Medicine (pharmaceuticals) and MedTech (medical devices), focusing on areas like immunology, oncology, neuroscience, and surgery.",
         "ceo": "Mr. Joaquin  Duato",
         "hq": "New Brunswick, NJ, United States",
@@ -75675,19 +75675,14 @@
         "industry": "Drug Manufacturers - General",
         "profit_margin": 16.2,
         "roe": 20.02,
-        "target_price": 284.25635,
+        "target_price": 284.66544,
         "high_52": 290.25,
         "low_52": 200.91,
         "beta": 0.2,
-        "sharpe_ratio": 0.55,
-        "sortino_ratio": 0.82,
+        "sharpe_ratio": 0.49,
+        "sortino_ratio": 0.73,
         "max_drawdown_pct": -18.41,
         "full_history": [
-            {
-                "date": "2021-12-10",
-                "price": 144.15,
-                "drawdown": 0.0
-            },
             {
                 "date": "2021-12-13",
                 "price": 146.73,
@@ -77940,7 +77935,7 @@
             },
             {
                 "date": "2023-09-28",
-                "price": 143.35,
+                "price": 143.34,
                 "drawdown": -12.09
             },
             {
@@ -79545,8 +79540,8 @@
             },
             {
                 "date": "2025-01-08",
-                "price": 135.19,
-                "drawdown": -17.09
+                "price": 135.18,
+                "drawdown": -17.1
             },
             {
                 "date": "2025-01-10",
@@ -81952,6 +81947,11 @@
                 "date": "2026-12-09",
                 "price": 266.58,
                 "drawdown": -6.24
+            },
+            {
+                "date": "2026-12-10",
+                "price": 257.19,
+                "drawdown": -9.55
             }
         ],
         "financials": {
@@ -81967,10 +81967,10 @@
     {
         "symbol": "PFE",
         "name": "Pfizer, Inc.",
-        "price": 28.37,
-        "change": -0.03,
-        "change_percent": -0.11,
-        "market_cap": 161704855188.71762,
+        "price": 28.05,
+        "change": -0.08,
+        "change_percent": -0.28,
+        "market_cap": 159880892862.0067,
         "description": "Pfizer Inc. discovers, develops, manufactures, markets, distributes, and sells biopharmaceutical products in the United States and internationally. The company offers medicines and vaccines in various therapeutic areas, including cardiovascular and migraine under the Eliquis, Nurtec ODT/Vydura, Zavzpret, and the Premarin family brands; infectious diseases with unmet medical needs under the Prevnar family, Abrysvo, Nimenrix, FSME/IMMUN-TicoVac, and Trumenba brands; and COVID-19 prevention and treatment, and potential future mRNA and antiviral products under the Comirnaty and Paxlovid brands. It also provides medicines and vaccines in various therapeutic areas, such as biosimilars for chronic immune and inflammatory diseases under the Xeljanz, Enbrel, Inflectra, Litfulo, Velsipity, and Cibinqo brands; amyloidosis, hemophilia, endocrine diseases, and sickle cell disease under the Vyndaqel family, Oxbryta, BeneFIX, Somavert, Ngenla, and Genotropin brands; sterile injectable and anti-infective medicines under the Sulperazon, Medrol, Zavicefta, Zithromax, Octagam, and Panzyga brands; and biologics, small molecules, immunotherapies, and biosimilars under the Ibrance, Xtandi, Padcev, Adcetris, Inlyta, Lorbrena, Bosulif, Tukysa, Braftovi, Mektovi, Orgovyx, Elrexfio, Tivdak, and Talzenna brands. In addition, the company involved in the contract manufacturing business. It serves wholesalers, retailers, hospitals, clinics, government agencies, pharmacies, individual provider offices, retail pharmacies, and integrated delivery systems. The company has collaboration agreements with Bristol-Myers Squibb Company; Astellas Pharma US, Inc.; Merck KGaA; and BioNTech SE. Pfizer Inc. was founded in 1849 and is headquartered in New York, New York.",
         "ceo": "Dr. Albert  Bourla D.V.M., Ph.D.",
         "hq": "New York, NY, United States",
@@ -81984,15 +81984,10 @@
         "high_52": 31.44,
         "low_52": 23.62,
         "beta": 0.31,
-        "sharpe_ratio": -0.33,
-        "sortino_ratio": -0.53,
+        "sharpe_ratio": -0.38,
+        "sortino_ratio": -0.61,
         "max_drawdown_pct": -58.96,
         "full_history": [
-            {
-                "date": "2021-12-10",
-                "price": 40.28,
-                "drawdown": 0.0
-            },
             {
                 "date": "2021-12-13",
                 "price": 42.12,
@@ -88257,6 +88252,11 @@
                 "date": "2026-12-09",
                 "price": 28.37,
                 "drawdown": -39.3
+            },
+            {
+                "date": "2026-12-10",
+                "price": 28.05,
+                "drawdown": -39.99
             }
         ],
         "financials": {
@@ -88272,10 +88272,10 @@
     {
         "symbol": "UNH",
         "name": "UnitedHealth Group Incorporated",
-        "price": 359.68,
-        "change": -0.11,
-        "change_percent": -0.03,
-        "market_cap": 322281406161.8144,
+        "price": 346.02,
+        "change": 0.12,
+        "change_percent": 0.03,
+        "market_cap": 310041734014.22156,
         "description": "UnitedHealth Group Incorporated is a diversified health care company. It operates through two distinct platforms: UnitedHealthcare, which provides health care coverage and benefits services, and Optum, which provides information and technology-enabled health services. It is the largest healthcare company in the world by revenue.",
         "ceo": "Mr. Stephen J. Hemsley",
         "hq": "Eden Prairie, MN, United States",
@@ -88289,19 +88289,14 @@
         "high_52": 461.62,
         "low_52": 255.97,
         "beta": 0.56,
-        "sharpe_ratio": -0.07,
-        "sortino_ratio": -0.08,
+        "sharpe_ratio": -0.09,
+        "sortino_ratio": -0.1,
         "max_drawdown_pct": -61.39,
         "full_history": [
             {
-                "date": "2021-12-10",
-                "price": 435.53,
-                "drawdown": 0.0
-            },
-            {
                 "date": "2021-12-13",
                 "price": 435.44,
-                "drawdown": -0.02
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
@@ -88325,7 +88320,7 @@
             },
             {
                 "date": "2021-12-20",
-                "price": 440.54,
+                "price": 440.53,
                 "drawdown": -2.15
             },
             {
@@ -88510,7 +88505,7 @@
             },
             {
                 "date": "2022-02-11",
-                "price": 435.43,
+                "price": 435.44,
                 "drawdown": -5.43
             },
             {
@@ -88915,7 +88910,7 @@
             },
             {
                 "date": "2022-06-09",
-                "price": 447.04,
+                "price": 447.05,
                 "drawdown": -10.36
             },
             {
@@ -90135,7 +90130,7 @@
             },
             {
                 "date": "2023-05-31",
-                "price": 451.01,
+                "price": 451.02,
                 "drawdown": -11.65
             },
             {
@@ -91345,7 +91340,7 @@
             },
             {
                 "date": "2024-05-16",
-                "price": 489.96,
+                "price": 489.97,
                 "drawdown": -5.04
             },
             {
@@ -91720,7 +91715,7 @@
             },
             {
                 "date": "2024-09-04",
-                "price": 570.31,
+                "price": 570.3,
                 "drawdown": 0.0
             },
             {
@@ -91806,7 +91801,7 @@
             {
                 "date": "2024-09-27",
                 "price": 551.17,
-                "drawdown": -3.36
+                "drawdown": -3.35
             },
             {
                 "date": "2024-09-30",
@@ -92200,7 +92195,7 @@
             },
             {
                 "date": "2025-01-23",
-                "price": 503.76,
+                "price": 503.77,
                 "drawdown": -14.95
             },
             {
@@ -94562,6 +94557,11 @@
                 "date": "2026-12-09",
                 "price": 359.68,
                 "drawdown": -39.27
+            },
+            {
+                "date": "2026-12-10",
+                "price": 346.02,
+                "drawdown": -41.58
             }
         ],
         "financials": {
@@ -94577,10 +94577,10 @@
     {
         "symbol": "LLY",
         "name": "Eli Lilly and Company",
-        "price": 1407.69,
-        "change": 0.28,
-        "change_percent": 0.02,
-        "market_cap": 1253892820496.2983,
+        "price": 1369.98,
+        "change": -1.02,
+        "change_percent": -0.07,
+        "market_cap": 1220302860172.016,
         "description": "Eli Lilly and Company discovers, develops, and markets human pharmaceuticals worldwide. The company focuses on endocrinology, oncology, neuroscience, and immunology. It has seen significant growth driven by its portfolio of diabetes and obesity treatments, including Mounjaro and Zepbound.",
         "ceo": "Mr. David A. Ricks",
         "hq": "Indianapolis, IN, United States",
@@ -94594,15 +94594,10 @@
         "high_52": 1475.25,
         "low_52": 850.51,
         "beta": 0.4,
-        "sharpe_ratio": 1.14,
-        "sortino_ratio": 1.71,
+        "sharpe_ratio": 1.11,
+        "sortino_ratio": 1.67,
         "max_drawdown_pct": -34.48,
         "full_history": [
-            {
-                "date": "2021-12-10",
-                "price": 233.78,
-                "drawdown": 0.0
-            },
             {
                 "date": "2021-12-13",
                 "price": 237.98,
@@ -96770,7 +96765,7 @@
             },
             {
                 "date": "2023-09-05",
-                "price": 546.15,
+                "price": 546.14,
                 "drawdown": 0.0
             },
             {
@@ -97310,7 +97305,7 @@
             },
             {
                 "date": "2024-02-08",
-                "price": 721.13,
+                "price": 721.14,
                 "drawdown": 0.0
             },
             {
@@ -98290,7 +98285,7 @@
             },
             {
                 "date": "2024-11-18",
-                "price": 717.48,
+                "price": 717.47,
                 "drawdown": -24.13
             },
             {
@@ -99795,7 +99790,7 @@
             },
             {
                 "date": "2026-02-03",
-                "price": 997.43,
+                "price": 997.42,
                 "drawdown": -9.59
             },
             {
@@ -100867,6 +100862,11 @@
                 "date": "2026-12-09",
                 "price": 1407.69,
                 "drawdown": -2.48
+            },
+            {
+                "date": "2026-12-10",
+                "price": 1369.98,
+                "drawdown": -5.09
             }
         ],
         "financials": {
@@ -100882,10 +100882,10 @@
     {
         "symbol": "XOM",
         "name": "Exxon Mobil Corporation",
-        "price": 163.31,
-        "change": 0.19,
-        "change_percent": 0.12,
-        "market_cap": 666177807370.6008,
+        "price": 161.01,
+        "change": -0.09,
+        "change_percent": -0.06,
+        "market_cap": 656795583300.6018,
         "description": "Exxon Mobil Corporation is one of the world's largest publicly traded international oil and gas companies. It explores for and produces crude oil and natural gas, manufactures petroleum products, and transports and sells crude oil, natural gas, and petroleum products. It is also a major manufacturer of commodity petrochemicals.",
         "ceo": "Mr. Darren W. Woods",
         "hq": "Spring, TX, United States",
@@ -100899,84 +100899,79 @@
         "high_52": 188.5,
         "low_52": 114.61,
         "beta": 0.19,
-        "sharpe_ratio": 0.83,
-        "sortino_ratio": 1.2,
+        "sharpe_ratio": 0.84,
+        "sortino_ratio": 1.21,
         "max_drawdown_pct": -20.51,
         "full_history": [
             {
-                "date": "2021-12-10",
-                "price": 53.25,
-                "drawdown": 0.0
-            },
-            {
                 "date": "2021-12-13",
                 "price": 52.09,
-                "drawdown": -2.18
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
                 "price": 52.01,
-                "drawdown": -2.33
+                "drawdown": -0.15
             },
             {
                 "date": "2021-12-15",
                 "price": 51.78,
-                "drawdown": -2.76
+                "drawdown": -0.6
             },
             {
                 "date": "2021-12-16",
                 "price": 51.87,
-                "drawdown": -2.59
+                "drawdown": -0.42
             },
             {
                 "date": "2021-12-17",
                 "price": 50.74,
-                "drawdown": -4.71
+                "drawdown": -2.59
             },
             {
                 "date": "2021-12-20",
                 "price": 50.0,
-                "drawdown": -6.1
+                "drawdown": -4.01
             },
             {
                 "date": "2021-12-21",
                 "price": 51.13,
-                "drawdown": -3.98
+                "drawdown": -1.84
             },
             {
                 "date": "2021-12-22",
                 "price": 51.55,
-                "drawdown": -3.19
+                "drawdown": -1.04
             },
             {
                 "date": "2021-12-23",
                 "price": 51.57,
-                "drawdown": -3.15
+                "drawdown": -1.0
             },
             {
                 "date": "2021-12-27",
                 "price": 52.31,
-                "drawdown": -1.77
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-28",
                 "price": 52.14,
-                "drawdown": -2.08
+                "drawdown": -0.32
             },
             {
                 "date": "2021-12-29",
                 "price": 51.68,
-                "drawdown": -2.95
+                "drawdown": -1.2
             },
             {
                 "date": "2021-12-30",
                 "price": 51.38,
-                "drawdown": -3.51
+                "drawdown": -1.78
             },
             {
                 "date": "2021-12-31",
                 "price": 51.72,
-                "drawdown": -2.87
+                "drawdown": -1.13
             },
             {
                 "date": "2022-01-03",
@@ -107172,6 +107167,11 @@
                 "date": "2026-12-09",
                 "price": 163.31,
                 "drawdown": -12.24
+            },
+            {
+                "date": "2026-12-10",
+                "price": 161.01,
+                "drawdown": -13.47
             }
         ],
         "financials": {
@@ -107187,10 +107187,10 @@
     {
         "symbol": "CVX",
         "name": "Chevron Corporation",
-        "price": 212.37,
-        "change": -0.05,
-        "change_percent": -0.02,
-        "market_cap": 414387735768.2141,
+        "price": 210.08,
+        "change": -0.92,
+        "change_percent": -0.44,
+        "market_cap": 409919377927.7322,
         "description": "Chevron Corporation is an integrated energy company with operations worldwide. It is involved in every facet of the energy industry, including exploration, production, and transportation of crude oil and natural gas, as well as refining, marketing, and distributing fuels and petrochemicals.",
         "ceo": "Mr. Michael K. Wirth",
         "hq": "Houston, TX, United States",
@@ -107204,59 +107204,54 @@
         "high_52": 236.48,
         "low_52": 146.49,
         "beta": 0.49,
-        "sharpe_ratio": 0.59,
-        "sortino_ratio": 0.8,
+        "sharpe_ratio": 0.6,
+        "sortino_ratio": 0.81,
         "max_drawdown_pct": -24.95,
         "full_history": [
             {
-                "date": "2021-12-10",
-                "price": 97.16,
-                "drawdown": 0.0
-            },
-            {
                 "date": "2021-12-13",
                 "price": 95.14,
-                "drawdown": -2.08
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
                 "price": 95.42,
-                "drawdown": -1.79
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-15",
                 "price": 94.87,
-                "drawdown": -2.36
+                "drawdown": -0.58
             },
             {
                 "date": "2021-12-16",
                 "price": 95.76,
-                "drawdown": -1.44
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-17",
                 "price": 93.27,
-                "drawdown": -4.0
+                "drawdown": -2.6
             },
             {
                 "date": "2021-12-20",
                 "price": 93.31,
-                "drawdown": -3.96
+                "drawdown": -2.56
             },
             {
                 "date": "2021-12-21",
                 "price": 94.8,
-                "drawdown": -2.43
+                "drawdown": -1.0
             },
             {
                 "date": "2021-12-22",
                 "price": 95.34,
-                "drawdown": -1.87
+                "drawdown": -0.44
             },
             {
                 "date": "2021-12-23",
                 "price": 95.57,
-                "drawdown": -1.64
+                "drawdown": -0.2
             },
             {
                 "date": "2021-12-27",
@@ -107460,8 +107455,8 @@
             },
             {
                 "date": "2022-02-23",
-                "price": 112.45,
-                "drawdown": -1.33
+                "price": 112.46,
+                "drawdown": -1.32
             },
             {
                 "date": "2022-02-24",
@@ -113477,6 +113472,11 @@
                 "date": "2026-12-09",
                 "price": 212.37,
                 "drawdown": -9.08
+            },
+            {
+                "date": "2026-12-10",
+                "price": 210.08,
+                "drawdown": -10.06
             }
         ],
         "financials": {
@@ -113492,10 +113492,10 @@
     {
         "symbol": "KO",
         "name": "Coca-Cola Company (The)",
-        "price": 96.08,
-        "change": 0.23,
-        "change_percent": 0.24,
-        "market_cap": 413326784223.8184,
+        "price": 95.18,
+        "change": 0.18,
+        "change_percent": 0.19,
+        "market_cap": 409455065558.1364,
         "description": "The Coca-Cola Company is a total beverage company, offering over 500 brands in more than 200 countries and territories. Its portfolio includes sparkling soft drinks, water, juice, dairy, and plant-based beverages. The company operates a massive global distribution system and owns five of the world's top six non-alcoholic sparkling soft drink brands.",
         "ceo": "Mr. James Robert B. Quincey",
         "hq": "Atlanta, GA, United States",
@@ -113509,15 +113509,10 @@
         "high_52": 100.56,
         "low_52": 67.27,
         "beta": 0.26,
-        "sharpe_ratio": 0.66,
-        "sortino_ratio": 1.01,
+        "sharpe_ratio": 0.62,
+        "sortino_ratio": 0.94,
         "max_drawdown_pct": -17.28,
         "full_history": [
-            {
-                "date": "2021-12-10",
-                "price": 48.72,
-                "drawdown": 0.0
-            },
             {
                 "date": "2021-12-13",
                 "price": 50.01,
@@ -119145,8 +119140,8 @@
             },
             {
                 "date": "2026-06-09",
-                "price": 79.89,
-                "drawdown": -0.71
+                "price": 79.9,
+                "drawdown": -0.7
             },
             {
                 "date": "2026-06-10",
@@ -119782,6 +119777,11 @@
                 "date": "2026-12-09",
                 "price": 96.08,
                 "drawdown": -2.88
+            },
+            {
+                "date": "2026-12-10",
+                "price": 95.18,
+                "drawdown": -3.79
             }
         ],
         "financials": {
@@ -119797,10 +119797,10 @@
     {
         "symbol": "PEP",
         "name": "Pepsico, Inc.",
-        "price": 136.46,
-        "change": 0.28,
-        "change_percent": 0.21,
-        "market_cap": 185959658563.5827,
+        "price": 134.17,
+        "change": 0.17,
+        "change_percent": 0.13,
+        "market_cap": 182838969818.38654,
         "description": "PepsiCo, Inc. is a leading global food and beverage company. Its portfolio includes Frito-Lay, Gatorade, Pepsi-Cola, Quaker, and Tropicana. The company distinguishes itself with a balanced revenue mix between convenient foods (snacks) and beverages, giving it resilience across different market cycles.",
         "ceo": "Mr. Ramon Luis Laguarta",
         "hq": "Purchase, NY, United States",
@@ -119814,15 +119814,10 @@
         "high_52": 171.48,
         "low_52": 123.47,
         "beta": 0.3,
-        "sharpe_ratio": -0.16,
-        "sortino_ratio": -0.24,
+        "sharpe_ratio": -0.18,
+        "sortino_ratio": -0.27,
         "max_drawdown_pct": -30.32,
         "full_history": [
-            {
-                "date": "2021-12-10",
-                "price": 143.12,
-                "drawdown": 0.0
-            },
             {
                 "date": "2021-12-13",
                 "price": 143.83,
@@ -120470,7 +120465,7 @@
             },
             {
                 "date": "2022-06-17",
-                "price": 134.83,
+                "price": 134.84,
                 "drawdown": -10.9
             },
             {
@@ -123190,7 +123185,7 @@
             },
             {
                 "date": "2024-08-19",
-                "price": 157.92,
+                "price": 157.93,
                 "drawdown": -8.03
             },
             {
@@ -123965,7 +123960,7 @@
             },
             {
                 "date": "2025-04-02",
-                "price": 138.9,
+                "price": 138.89,
                 "drawdown": -19.11
             },
             {
@@ -126087,6 +126082,11 @@
                 "date": "2026-12-09",
                 "price": 136.46,
                 "drawdown": -20.53
+            },
+            {
+                "date": "2026-12-10",
+                "price": 134.17,
+                "drawdown": -21.86
             }
         ],
         "financials": {
@@ -126102,10 +126102,10 @@
     {
         "symbol": "MCD",
         "name": "McDonald's Corporation",
-        "price": 282.3,
-        "change": -0.7,
-        "change_percent": -0.25,
-        "market_cap": 199243024615.66357,
+        "price": 283.32,
+        "change": 0.79,
+        "change_percent": 0.28,
+        "market_cap": 199962938839.40186,
         "description": "McDonald's Corporation operates and franchises the world's largest restaurant chain by revenue. With over 40,000 locations in over 100 countries, it serves millions of customers daily. The company primarily generates revenue through rent, royalties, and fees paid by franchisees, as well as sales in company-operated restaurants.",
         "ceo": "Mr. Christopher J. Kempczinski",
         "hq": "Chicago, IL, United States",
@@ -126119,29 +126119,24 @@
         "high_52": 341.75,
         "low_52": 229.2,
         "beta": 0.4,
-        "sharpe_ratio": 0.07,
-        "sortino_ratio": 0.11,
+        "sharpe_ratio": 0.08,
+        "sortino_ratio": 0.13,
         "max_drawdown_pct": -30.98,
         "full_history": [
             {
-                "date": "2021-12-10",
-                "price": 235.5,
-                "drawdown": 0.0
-            },
-            {
                 "date": "2021-12-13",
                 "price": 233.83,
-                "drawdown": -0.71
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
                 "price": 233.32,
-                "drawdown": -0.93
+                "drawdown": -0.22
             },
             {
                 "date": "2021-12-15",
                 "price": 235.1,
-                "drawdown": -0.17
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-16",
@@ -129565,7 +129560,7 @@
             },
             {
                 "date": "2024-09-09",
-                "price": 275.58,
+                "price": 275.59,
                 "drawdown": -1.32
             },
             {
@@ -132392,6 +132387,11 @@
                 "date": "2026-12-09",
                 "price": 282.3,
                 "drawdown": -15.02
+            },
+            {
+                "date": "2026-12-10",
+                "price": 283.32,
+                "drawdown": -14.71
             }
         ],
         "financials": {
@@ -132407,10 +132407,10 @@
     {
         "symbol": "WMT",
         "name": "Walmart Inc.",
-        "price": 126.22,
-        "change": 0.17,
-        "change_percent": 0.13,
-        "market_cap": 999469280191.6609,
+        "price": 124.62,
+        "change": 0.12,
+        "change_percent": 0.1,
+        "market_cap": 986799740437.4872,
         "description": "Walmart Inc. engages in the operation of retail, wholesale, and other units worldwide. It is the world's largest retailer and private employer, operating a vast network of hypermarkets, discount department stores, and grocery stores. The company focuses on everyday low prices and has a rapidly growing e-commerce business.",
         "ceo": "Mr. C. Douglas McMillon",
         "hq": "Bentonville, AR, United States",
@@ -132424,20 +132424,10 @@
         "high_52": 135.16,
         "low_52": 102.15,
         "beta": 0.51,
-        "sharpe_ratio": 0.86,
-        "sortino_ratio": 1.09,
+        "sharpe_ratio": 0.84,
+        "sortino_ratio": 1.06,
         "max_drawdown_pct": -25.74,
         "full_history": [
-            {
-                "date": "2021-12-09",
-                "price": null,
-                "drawdown": 0
-            },
-            {
-                "date": "2021-12-10",
-                "price": 44.34,
-                "drawdown": 0.0
-            },
             {
                 "date": "2021-12-13",
                 "price": 45.14,
@@ -138702,6 +138692,11 @@
                 "date": "2026-12-09",
                 "price": 126.22,
                 "drawdown": -5.72
+            },
+            {
+                "date": "2026-12-10",
+                "price": 124.62,
+                "drawdown": -6.92
             }
         ],
         "financials": {
@@ -138717,10 +138712,10 @@
     {
         "symbol": "COST",
         "name": "Costco Wholesale Corporation",
-        "price": 1081.25,
-        "change": -3.61,
-        "change_percent": -0.33,
-        "market_cap": 479133608606.25,
+        "price": 1066.32,
+        "change": -4.03,
+        "change_percent": -0.38,
+        "market_cap": 472517663624.78723,
         "description": "Costco Wholesale Corporation operates an international chain of membership warehouses. The company carries quality brand-name merchandise at substantially lower prices than are typically found at conventional wholesale or retail sources. Its business model relies heavily on membership fees, which drive the majority of its operating income.",
         "ceo": "Mr. Ron M. Vachris",
         "hq": "Issaquah, WA, United States",
@@ -138734,24 +138729,19 @@
         "high_52": 1123.67,
         "low_52": 844.06,
         "beta": 0.82,
-        "sharpe_ratio": 0.59,
-        "sortino_ratio": 0.78,
+        "sharpe_ratio": 0.58,
+        "sortino_ratio": 0.77,
         "max_drawdown_pct": -31.4,
         "full_history": [
             {
-                "date": "2021-12-10",
-                "price": 515.18,
-                "drawdown": 0.0
-            },
-            {
                 "date": "2021-12-13",
                 "price": 513.7,
-                "drawdown": -0.29
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
                 "price": 502.75,
-                "drawdown": -2.41
+                "drawdown": -2.13
             },
             {
                 "date": "2021-12-15",
@@ -139820,7 +139810,7 @@
             },
             {
                 "date": "2022-10-20",
-                "price": 430.42,
+                "price": 430.43,
                 "drawdown": -23.33
             },
             {
@@ -140295,7 +140285,7 @@
             },
             {
                 "date": "2023-03-09",
-                "price": 445.8,
+                "price": 445.81,
                 "drawdown": -20.59
             },
             {
@@ -140630,7 +140620,7 @@
             },
             {
                 "date": "2023-06-14",
-                "price": 491.16,
+                "price": 491.15,
                 "drawdown": -12.51
             },
             {
@@ -141640,7 +141630,7 @@
             },
             {
                 "date": "2024-04-04",
-                "price": 675.11,
+                "price": 675.12,
                 "drawdown": -10.27
             },
             {
@@ -142430,7 +142420,7 @@
             },
             {
                 "date": "2024-11-18",
-                "price": 884.52,
+                "price": 884.53,
                 "drawdown": -2.57
             },
             {
@@ -142700,7 +142690,7 @@
             },
             {
                 "date": "2025-02-07",
-                "price": 1005.2,
+                "price": 1005.21,
                 "drawdown": -0.57
             },
             {
@@ -145007,6 +144997,11 @@
                 "date": "2026-12-09",
                 "price": 1081.25,
                 "drawdown": -2.15
+            },
+            {
+                "date": "2026-12-10",
+                "price": 1066.32,
+                "drawdown": -3.5
             }
         ],
         "financials": {
@@ -145022,10 +145017,10 @@
     {
         "symbol": "BA",
         "name": "Boeing Company (The)",
-        "price": 162.4,
-        "change": 0.08,
-        "change_percent": 0.05,
-        "market_cap": 128693865419.26941,
+        "price": 158.04,
+        "change": 0.78,
+        "change_percent": 0.5,
+        "market_cap": 125238783197.19635,
         "description": "The Boeing Company designs, manufactures, and sells airplanes, rotorcraft, rockets, satellites, and telecommunications equipment worldwide. It is one of the largest global aircraft manufacturers and a top defense contractor, operating through Commercial Airplanes, Defense, Space & Security, and Global Services segments.",
         "ceo": "Mr. Robert K. Ortberg",
         "hq": "Arlington, VA, United States",
@@ -145044,59 +145039,54 @@
         "max_drawdown_pct": -48.73,
         "full_history": [
             {
-                "date": "2021-12-10",
-                "price": 205.06,
-                "drawdown": 0.0
-            },
-            {
                 "date": "2021-12-13",
                 "price": 197.4,
-                "drawdown": -3.74
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
                 "price": 195.5,
-                "drawdown": -4.66
+                "drawdown": -0.96
             },
             {
                 "date": "2021-12-15",
                 "price": 195.43,
-                "drawdown": -4.7
+                "drawdown": -1.0
             },
             {
                 "date": "2021-12-16",
                 "price": 190.79,
-                "drawdown": -6.96
+                "drawdown": -3.35
             },
             {
                 "date": "2021-12-17",
                 "price": 192.63,
-                "drawdown": -6.06
+                "drawdown": -2.42
             },
             {
                 "date": "2021-12-20",
                 "price": 188.48,
-                "drawdown": -8.09
+                "drawdown": -4.52
             },
             {
                 "date": "2021-12-21",
                 "price": 199.52,
-                "drawdown": -2.7
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-22",
                 "price": 201.69,
-                "drawdown": -1.64
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-23",
                 "price": 204.22,
-                "drawdown": -0.41
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-27",
                 "price": 203.17,
-                "drawdown": -0.92
+                "drawdown": -0.51
             },
             {
                 "date": "2021-12-28",
@@ -151312,6 +151302,11 @@
                 "date": "2026-12-09",
                 "price": 162.4,
                 "drawdown": -38.55
+            },
+            {
+                "date": "2026-12-10",
+                "price": 158.04,
+                "drawdown": -40.2
             }
         ],
         "financials": {
@@ -151327,10 +151322,10 @@
     {
         "symbol": "CAT",
         "name": "Caterpillar, Inc.",
-        "price": 574.87,
-        "change": 14.41,
-        "change_percent": 2.57,
-        "market_cap": 263057160573.03345,
+        "price": 530.2,
+        "change": -0.3,
+        "change_percent": -0.06,
+        "market_cap": 242616436640.66638,
         "description": "Caterpillar Inc. is the world's leading manufacturer of construction and mining equipment, off-highway diesel and natural gas engines, industrial gas turbines, and diesel-electric locomotives. The company serves the construction, resource, and energy & transportation industries through a global dealer network.",
         "ceo": "Mr. Joseph E. Creed CPA",
         "hq": "Irving, TX, United States",
@@ -151344,29 +151339,24 @@
         "high_52": 1073.46,
         "low_52": 508.11,
         "beta": 1.65,
-        "sharpe_ratio": 0.73,
-        "sortino_ratio": 1.06,
+        "sharpe_ratio": 0.68,
+        "sortino_ratio": 0.99,
         "max_drawdown_pct": -51.86,
         "full_history": [
             {
-                "date": "2021-12-10",
-                "price": 187.28,
-                "drawdown": 0.0
-            },
-            {
                 "date": "2021-12-13",
                 "price": 185.25,
-                "drawdown": -1.08
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
                 "price": 185.6,
-                "drawdown": -0.9
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-15",
                 "price": 186.44,
-                "drawdown": -0.45
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-16",
@@ -152420,7 +152410,7 @@
             },
             {
                 "date": "2022-10-18",
-                "price": 171.78,
+                "price": 171.77,
                 "drawdown": -21.0
             },
             {
@@ -153165,8 +153155,8 @@
             },
             {
                 "date": "2023-05-23",
-                "price": 202.45,
-                "drawdown": -19.15
+                "price": 202.44,
+                "drawdown": -19.16
             },
             {
                 "date": "2023-05-24",
@@ -154930,7 +154920,7 @@
             },
             {
                 "date": "2024-10-17",
-                "price": 383.97,
+                "price": 383.96,
                 "drawdown": -1.87
             },
             {
@@ -157617,6 +157607,11 @@
                 "date": "2026-12-09",
                 "price": 574.87,
                 "drawdown": -45.79
+            },
+            {
+                "date": "2026-12-10",
+                "price": 530.2,
+                "drawdown": -50.0
             }
         ],
         "financials": {
@@ -157632,10 +157627,10 @@
     {
         "symbol": "MMM",
         "name": "3M Company",
-        "price": 192.73,
-        "change": 1.24,
-        "change_percent": 0.65,
-        "market_cap": 99589288589.31308,
+        "price": 184.46,
+        "change": -8.27,
+        "change_percent": -4.29,
+        "market_cap": 95315940689.29373,
         "description": "3M Company is a diversified technology company with a global presence. It operates through segments including Safety and Industrial, Transportation and Electronics, and Consumer. Known for innovation, 3M produces over 60,000 products, ranging from adhesives and abrasives to medical products and electronic materials.",
         "ceo": "Mr. William M. Brown",
         "hq": "Saint Paul, MN, United States",
@@ -157649,29 +157644,24 @@
         "high_52": 196.9,
         "low_52": 139.34,
         "beta": 1.02,
-        "sharpe_ratio": 0.31,
-        "sortino_ratio": 0.49,
-        "max_drawdown_pct": -48.53,
+        "sharpe_ratio": 0.29,
+        "sortino_ratio": 0.45,
+        "max_drawdown_pct": -48.54,
         "full_history": [
-            {
-                "date": "2021-12-10",
-                "price": 124.78,
-                "drawdown": 0.0
-            },
             {
                 "date": "2021-12-13",
                 "price": 123.0,
-                "drawdown": -1.43
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-14",
                 "price": 123.1,
-                "drawdown": -1.35
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-15",
                 "price": 123.85,
-                "drawdown": -0.75
+                "drawdown": 0.0
             },
             {
                 "date": "2021-12-16",
@@ -159995,8 +159985,8 @@
             },
             {
                 "date": "2023-10-23",
-                "price": 65.64,
-                "drawdown": -48.53
+                "price": 65.63,
+                "drawdown": -48.54
             },
             {
                 "date": "2023-10-24",
@@ -163922,6 +163912,11 @@
                 "date": "2026-12-09",
                 "price": 192.73,
                 "drawdown": -0.21
+            },
+            {
+                "date": "2026-12-10",
+                "price": 184.46,
+                "drawdown": -4.49
             }
         ],
         "financials": {
